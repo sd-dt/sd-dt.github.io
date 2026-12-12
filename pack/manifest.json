@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
     "version":  "0.2.0",
-    "generated":  "2026-12-13T00:50:44Z",
+    "generated":  "2026-12-13T01:01:52Z",
     "files":  [
                   {
                       "path":  "mods/[3D 皮肤层] skinlayers3d-fabric-1.12.0-mc26.3.jar",
@@ -662,6 +662,12 @@
                       "sha256":  "b3291ea71759560c422db18fa8a8475302912c5b8f0f2b99f9d2861774561986",
                       "size":  36964,
                       "url":  "https://sd-dt.github.io/pack/mods/mapmipmapmod-1.3.0%2B26.3.jar"
+                  },
+                  {
+                      "path":  "mods/maumm-0.1.0.jar",
+                      "sha256":  "401e62768b2de5edd0f80eca16d334d2f9b9ec8918bd3df7f5a6ec43a1e3b689",
+                      "size":  19069,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-0.1.0.jar"
                   },
                   {
                       "path":  "mods/mcedia-mtv-allinone-versionpack-1.4.9.jar",
