@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>sd-dt AutoModpack 静态托管</title>
+<meta name="robots" content="noindex">
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:760px;margin:12vh auto;padding:0 20px;line-height:1.7;color:#222}code{background:#f2f2f2;padding:2px 6px;border-radius:4px}</style>
+</head>
+<body>
+<h1>sd-dt · AutoModpack 静态托管根站点</h1>
+<p>这个域名根只用来给 AutoModpack 客户端提供版本索引与对象文件，不是给浏览器看的页面。</p>
+<ul>
+  <li><code>/head</code> — 当前版本指针</li>
+  <li><code>/journal</code> — 变更日志</li>
+  <li><code>/objects/&lt;sha1&gt;</code> — 具体文件内容</li>
+</ul>
+<p>整合包本体与说明见 <a href="https://github.com/sd-dt/Azusa_march3_dt-26.3">Azusa_march3_dt-26.3</a>。</p>
+<p>维护方式：在安装了 AutoModpack 的实例里执行 <code>/automodpack generate export-http &lt;目录&gt;</code>，把导出目录的内容整份覆盖到本仓库根目录（保留 <code>.nojekyll</code>），提交并推送。</p>
+</body>
+</html>
