@@ -5,7 +5,9 @@
     "remove":  [
                    "mods/maumm-0.1.0.jar",
                    "mods/instance-mover-fabric-v26-1.1.4.jar",
-                   "mods/MuoniumPlayer-26.3-fabric-2.7.4.jar"
+                   "mods/MuoniumPlayer-26.3-fabric-2.7.4.jar",
+                   "mods/maumm-0.1.1.jar",
+                   "mods/maumm-0.1.2.jar"
                ],
     "files":  [
                   {
