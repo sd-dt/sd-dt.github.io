@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.2.4",
-    "generated":  "2026-12-13T05:34:45Z",
+    "version":  "0.2.5",
+    "generated":  "2026-12-13T05:40:33Z",
     "remove":  [
                    "mods/maumm-0.1.0.jar",
                    "mods/instance-mover-fabric-v26-1.1.4.jar",
@@ -925,8 +925,8 @@
                   },
                   {
                       "path":  "mods/maumm-0.1.4.jar",
-                      "sha256":  "9ea6ee194776113b52f43b29fc1c0dc160e20a3b1ecfceb97b746e03d26e4619",
-                      "size":  25834,
+                      "sha256":  "4599e0cd1436642b0df3464e07684cb9af5cf9c780e18130ce485aa7864eb0ad",
+                      "size":  26039,
                       "url":  "https://sd-dt.github.io/pack/mods/maumm-0.1.4.jar"
                   }
               ]
