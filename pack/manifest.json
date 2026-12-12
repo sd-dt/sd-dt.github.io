@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.2.0",
-    "generated":  "2026-12-13T01:01:52Z",
+    "version":  "0.2.1",
+    "generated":  "2026-12-13T04:44:18Z",
     "files":  [
                   {
                       "path":  "mods/[3D 皮肤层] skinlayers3d-fabric-1.12.0-mc26.3.jar",
@@ -544,12 +544,6 @@
                       "url":  "https://cdn.modrinth.com/data/4das1Fjq/versions/U1mfuj15/Flashback-0.50.0-for-MC26.3.jar"
                   },
                   {
-                      "path":  "mods/flashbackfix-1.0.0-263.jar",
-                      "sha256":  "4a1d2409416d21e29390b1182b5b968cc53fe78485e21595de082f6798b7e7ee",
-                      "size":  2155,
-                      "url":  "https://sd-dt.github.io/pack/mods/flashbackfix-1.0.0-263.jar"
-                  },
-                  {
                       "path":  "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
                       "sha256":  "95cc2bd7a943f910a54baf2f65acde301dcfb3d8aeff2c989c04c416d5a4a1cd",
                       "size":  609574,
@@ -596,12 +590,6 @@
                       "sha256":  "2c6bdd0ee38b7aec1489c22da0feb51016af7e73bc4183c612dc613299ff41e8",
                       "size":  233456,
                       "url":  "https://cdn.modrinth.com/data/hsPB5xMD/versions/FQbm3Xjt/immersive-hotbar-1.4.0.alpha.1-26.3.jar"
-                  },
-                  {
-                      "path":  "mods/instance-mover-fabric-v26-1.1.4.jar",
-                      "sha256":  "d282d71d54cbaf9b3f6825deae263f4b2df571a23e0fd77615bee0929a4e8724",
-                      "size":  440389,
-                      "url":  "https://sd-dt.github.io/pack/mods/instance-mover-fabric-v26-1.1.4.jar"
                   },
                   {
                       "path":  "mods/iris-fabric-1.11.7+mc26.3.jar",
@@ -664,12 +652,6 @@
                       "url":  "https://sd-dt.github.io/pack/mods/mapmipmapmod-1.3.0%2B26.3.jar"
                   },
                   {
-                      "path":  "mods/maumm-0.1.0.jar",
-                      "sha256":  "401e62768b2de5edd0f80eca16d334d2f9b9ec8918bd3df7f5a6ec43a1e3b689",
-                      "size":  19069,
-                      "url":  "https://sd-dt.github.io/pack/mods/maumm-0.1.0.jar"
-                  },
-                  {
                       "path":  "mods/mcedia-mtv-allinone-versionpack-1.4.9.jar",
                       "sha256":  "d17873332cea32f656f70fc6633d82c4e734295024e153381b62164a721ba0f2",
                       "size":  35295553,
@@ -686,12 +668,6 @@
                       "sha256":  "b9c2f7d7a7dfa48c37fc2178b37d8bd91e749b4d8b0339ffbf70d0ffe6d448b6",
                       "size":  1180570,
                       "url":  "https://cdn.modrinth.com/data/TjSm1wrD/versions/ZZxMH54x/modernfix-5.27.21-build.1.jar"
-                  },
-                  {
-                      "path":  "mods/MuoniumPlayer-26.3-fabric-2.7.4.jar",
-                      "sha256":  "5412a40e815ac6b6b4c0caf4edb247ef6b9589d224ff2921c61d33f92937852b",
-                      "size":  24791172,
-                      "url":  "https://sd-dt.github.io/pack/mods/MuoniumPlayer-26.3-fabric-2.7.4.jar"
                   },
                   {
                       "path":  "mods/netprodis-2.0.0+26.1.jar",
@@ -814,12 +790,6 @@
                       "url":  "https://cdn.modrinth.com/data/x02cBj9Y/versions/aAXJqboy/status-effect-bars-1.0.12.jar"
                   },
                   {
-                      "path":  "mods/stickwood-1.0.0-263.jar",
-                      "sha256":  "8181b896ab03172c9079334f3a2d192ab45d15895bc1f7eea911dc5c5edd955d",
-                      "size":  1461,
-                      "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.0.0-263.jar"
-                  },
-                  {
                       "path":  "mods/structure_layout_optimizer-1.1.5+26.3-fabric.jar",
                       "sha256":  "1fbc73b8ee693a1f0973d70bd61b0dd461221ff25831d81d92b557296267c0e2",
                       "size":  103483,
@@ -920,6 +890,36 @@
                       "sha256":  "7e1fa1490c4d14cf7ad28ddbb903b20a0626dade11a16302b9e897b76f080436",
                       "size":  580221,
                       "url":  "https://cdn.modrinth.com/data/w7ThoJFB/versions/TmQ26dl5/zoomify-2.17.2%2Bmc26.3-universal.jar"
+                  },
+                  {
+                      "path":  "mods/flashbackfix-1.0.0-263.jar",
+                      "sha256":  "eee4c972bd94a50a8e4817388af3ba653925d7470195b445dc8b7a3405076a5b",
+                      "size":  2144,
+                      "url":  "https://sd-dt.github.io/pack/mods/flashbackfix-1.0.0-263.jar"
+                  },
+                  {
+                      "path":  "mods/instance-mover-fabric-v26-1.1.9.jar",
+                      "sha256":  "8b2394938758e79b236fa58b0b1acef31de9a48bae0896cb71252d8792888d56",
+                      "size":  446927,
+                      "url":  "https://sd-dt.github.io/pack/mods/instance-mover-fabric-v26-1.1.9.jar"
+                  },
+                  {
+                      "path":  "mods/maumm-0.1.1.jar",
+                      "sha256":  "30930e079863cbf2087a07808f0641fec2f903f547a9a99fcd37ecf6dc2f9e64",
+                      "size":  19324,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-0.1.1.jar"
+                  },
+                  {
+                      "path":  "mods/guiscaleoddfix-1.0.0-263.jar",
+                      "sha256":  "41321ae017a9ba8da66b299474a557d88714250d6059d8ab7e685822ecd92a9b",
+                      "size":  2083,
+                      "url":  "https://sd-dt.github.io/pack/mods/guiscaleoddfix-1.0.0-263.jar"
+                  },
+                  {
+                      "path":  "mods/stickwood-1.0.0-263.jar",
+                      "sha256":  "8181b896ab03172c9079334f3a2d192ab45d15895bc1f7eea911dc5c5edd955d",
+                      "size":  1461,
+                      "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.0.0-263.jar"
                   }
               ]
 }
