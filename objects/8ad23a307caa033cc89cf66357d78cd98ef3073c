@@ -1,0 +1,934 @@
+{
+  "modpackId": "8f1zqz6",
+  "modpackName": "",
+  "automodpackVersion": "5.0.0-rc.8",
+  "loader": "fabric",
+  "loaderVersion": "0.20.1",
+  "mcVersion": "26.3",
+  "categories": {},
+  "groups": {
+    "main": {
+      "name": "",
+      "description": "",
+      "category": "",
+      "selection": "REQUIRED",
+      "requires": [],
+      "conflicts": [],
+      "compatiblePlatforms": [],
+      "files": {
+        "mods/BadOptimizations-3.0.2-26.1-4.jar": {
+          "size": "75769",
+          "editable": false,
+          "sha1": "074b20e416206e11713fd98ede0e770bf3530146",
+          "murmur": "3348426597"
+        },
+        "mods/BetterShulkerHud-2.2.5-beta.5+mc26.3.jar": {
+          "size": "766326",
+          "editable": false,
+          "sha1": "5b63222e98b2f449f40af46638272b9e90266540",
+          "murmur": "233936851"
+        },
+        "mods/CreativeCore_FABRIC_v2.14.25_mc26.3.jar": {
+          "size": "1422746",
+          "editable": false,
+          "sha1": "4d28a1ccab6a6d6709472ee3fb23c6e06f291830",
+          "murmur": "606546096"
+        },
+        "mods/DJP-Fabric-2.10.3-mc26.3.jar": {
+          "size": "784199",
+          "editable": false,
+          "sha1": "dc0192a0a7b3fee8339f9a6d783b65dc1ea7f320",
+          "murmur": "1368965820"
+        },
+        "mods/DetailArmorBarReconstructed-5.3.3-beta.1-26.3-fabric.jar": {
+          "size": "131293",
+          "editable": false,
+          "sha1": "3349a4b6fcd93b1ead982383b6ef6fe5ca3f0fe1",
+          "murmur": "2707075555"
+        },
+        "mods/EclipseUI-fabric-1.0.5-fabric-26.3.jar": {
+          "size": "1515518",
+          "editable": false,
+          "sha1": "1a1fb1dba40e50912684e0745e2363e4ca49d104",
+          "murmur": "2179038721"
+        },
+        "mods/Flashback-0.50.0-for-MC26.3.jar": {
+          "size": "201058728",
+          "editable": false,
+          "sha1": "1ecb0a5a5b23bddb74301d181b8a20972af07b2b",
+          "murmur": "692598199"
+        },
+        "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar": {
+          "size": "609574",
+          "editable": false,
+          "sha1": "a0d802d2cb010a5054c72f1ccf248433b6e0bafb",
+          "murmur": "3492800347"
+        },
+        "mods/Fuzz-v26.4-beta.1-mc26.3.jar": {
+          "size": "2005708",
+          "editable": false,
+          "sha1": "bbd296fdd5a4fafb67bfdbaf8dc72b6d2d41ff0d",
+          "murmur": "1293731023"
+        },
+        "mods/GlowTools-fabric-mc26.3-1.0.0-alpha.7.0.jar": {
+          "size": "86338",
+          "editable": false,
+          "sha1": "4963d31c61633226d94a56d0e97e858d1575d0c5",
+          "murmur": "785482168"
+        },
+        "mods/ImmediatelyFast-Fabric-1.17.1+26.3.jar": {
+          "size": "99586",
+          "editable": false,
+          "sha1": "f565bbeb201f2305e81761429d3f1f47e1c3a321",
+          "murmur": "3628926884"
+        },
+        "mods/Ixeris-4.7.0+26.3-fabric.jar": {
+          "size": "769443",
+          "editable": false,
+          "sha1": "7b5a8cfe221dee7cc74822a03eebfafb6fb22d38",
+          "murmur": "1772771407"
+        },
+        "mods/MuoniumPlayer-26.3-fabric-2.7.4.jar": {
+          "size": "24791172",
+          "editable": false,
+          "sha1": "9f61d53a230da9becbf05a390f815de9311e7877",
+          "murmur": "618556883"
+        },
+        "mods/NoChatRestrictions-Fabric-MC26.3-v1.4.0.jar": {
+          "size": "13859",
+          "editable": false,
+          "sha1": "b51227b9e5e3e5702a7280c164d3fcf3e9a6ab91",
+          "murmur": "2412289011"
+        },
+        "mods/PacketFixer-fabric-3.3.6.jar": {
+          "size": "32477",
+          "editable": false,
+          "sha1": "a71fcdee677e23583da12b9237ab165ae7a0c8b0",
+          "murmur": "2464809197"
+        },
+        "mods/ResourcefulConfig-6.0.2.jar": {
+          "size": "444092",
+          "editable": false,
+          "sha1": "c66b02799463e57baf8c9fa8979b2cf167e284b8",
+          "murmur": "358996461"
+        },
+        "mods/Satella.jar": {
+          "size": "2310960",
+          "editable": false,
+          "sha1": "775f524243faa23f49be37abcd8f15d5bc95aa4b",
+          "murmur": "2411593867"
+        },
+        "mods/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar": {
+          "size": "192490",
+          "editable": false,
+          "sha1": "b8e4e39123d40cb68cf1184aa14c0661da7c98a5",
+          "murmur": "3558843190"
+        },
+        "mods/Searchables-fabric-26.3-1.0.3.jar": {
+          "size": "79857",
+          "editable": false,
+          "sha1": "2712ba020dd0d373fb39c399c89497340e290117",
+          "murmur": "3920758043"
+        },
+        "mods/TSL-Web.jar": {
+          "size": "1475686",
+          "editable": false,
+          "sha1": "ef50d550e0897a1408acaadd275ec704aaafdc37",
+          "murmur": "3991934125"
+        },
+        "mods/TSLmod-0.2.4-26.3.jar": {
+          "size": "1327697",
+          "editable": false,
+          "sha1": "804d3858038e18d238cb3298ce60248d326abd9a",
+          "murmur": "2672880675"
+        },
+        "mods/ToolPose-0.0.1-beta-mc26.3.jar": {
+          "size": "353617",
+          "editable": false,
+          "sha1": "3a81497f6d35826604ab93f090fc757b75af26b2",
+          "murmur": "4162369489"
+        },
+        "mods/ViaFabricPlus-5.1.4.jar": {
+          "size": "10420655",
+          "editable": false,
+          "sha1": "d96d7fec6b549d7cf9d5a56755ab9d0f512cae5c",
+          "murmur": "3969102279"
+        },
+        "mods/[3D 皮肤层] skinlayers3d-fabric-1.12.0-mc26.3.jar": {
+          "size": "1892876",
+          "editable": false,
+          "sha1": "06f985924f9aff15ce3c65b4fa70f262ad08eacf",
+          "murmur": "2328666788"
+        },
+        "mods/[C^2M 引擎] c2me-fabric-mc26.3-0.4.2-alpha.0.126.jar": {
+          "size": "4706917",
+          "editable": false,
+          "sha1": "de15fbe4ca4357271d07771f0d31507702d0ce27",
+          "murmur": "4081159326"
+        },
+        "mods/[GUI 动画] guitween-3.4.2-26.3+fabric.jar": {
+          "size": "145671",
+          "editable": false,
+          "sha1": "d71d70bd3af0f2b5ee994db39307551b862b181f",
+          "murmur": "2308786940"
+        },
+        "mods/[Gugle的Carpet附加包] gugle-carpet-addition-v2.12.10+build.105.jar": {
+          "size": "423915",
+          "editable": false,
+          "sha1": "92a1950eb8bc3d19aa5f497fe9252676dcf73c39",
+          "murmur": "2023329929"
+        },
+        "mods/[Lambd的动态光源] lambdynamiclights-4.13.1-26.3.jar": {
+          "size": "1345731",
+          "editable": false,
+          "sha1": "55f32468fa1d515a637a65688bc02e03f35d329d",
+          "murmur": "928914185"
+        },
+        "mods/[REI物品管理器] RoughlyEnoughItems-26.3.824.jar": {
+          "size": "2421605",
+          "editable": false,
+          "sha1": "b7bfe27288f68027fab7277f4cf84b9d243f8978",
+          "murmur": "754956740"
+        },
+        "mods/[Reese的钠视频界面] reeses-sodium-options-fabric-2.2.5+mc26.3.jar": {
+          "size": "258082",
+          "editable": false,
+          "sha1": "305aa813172358eb5e95d0a7af02a44326261226",
+          "murmur": "3953964083"
+        },
+        "mods/[Xaero的世界地图] xaeroworldmap-fabric-26.3-1.47.3.jar": {
+          "size": "1488742",
+          "editable": false,
+          "sha1": "1edd445b5b9e477f3833fa83139334cb8bcbd020",
+          "murmur": "3155418295"
+        },
+        "mods/[Xaero的地图增强] XaeroPlus-2.37.3+fabric-26.3-WM1.47.3-MM26.6.3.jar": {
+          "size": "8216817",
+          "editable": false,
+          "sha1": "95e47ec7fcdf253f56cc6dffcd398c313c330eba",
+          "murmur": "1850833371"
+        },
+        "mods/[Xaero的小地图] xaerominimap-fabric-26.3-26.6.3.jar": {
+          "size": "2233178",
+          "editable": false,
+          "sha1": "eb94e39d8ebaac93757b6249c7b013c81be08a19",
+          "murmur": "1027820319"
+        },
+        "mods/[一键背包整理Next] InventoryProfilesNext-fabric-26.3-2.3.8.jar": {
+          "size": "1485260",
+          "editable": false,
+          "sha1": "2e0c90e7a1e7aab6cd6d65349f55b69f79995a9e",
+          "murmur": "2797833562"
+        },
+        "mods/[万用皮肤补丁] CustomSkinLoader_Universal-15.1.jar": {
+          "size": "222917",
+          "editable": false,
+          "sha1": "324e6921ecd576e44875981466e7f22170b6541a",
+          "murmur": "802685030"
+        },
+        "mods/[修复GPU内存泄漏] gpumemleakfix-fabric-26.3-1.9.jar": {
+          "size": "6246",
+          "editable": false,
+          "sha1": "f5ba48d34bc369083e9271dcb9201df130580e7c",
+          "murmur": "4017242827"
+        },
+        "mods/[创世神] worldedit-mod-7.4.6.jar": {
+          "size": "5166790",
+          "editable": false,
+          "sha1": "8f7962199ec8b3fef214b7f81c07fcf2d1eac28f",
+          "murmur": "3588700402"
+        },
+        "mods/[动态准星] dynamiccrosshair-9.15+26.3-fabric.jar": {
+          "size": "534473",
+          "editable": false,
+          "sha1": "b6692ce231f4e0b030d7bca5f728168349893c59",
+          "murmur": "963563703"
+        },
+        "mods/[双重快捷栏] double_hotbar-1.3.4-mc26.3-fabric.jar": {
+          "size": "36435",
+          "editable": false,
+          "sha1": "756a0fc099d4fc592ee45bbb816c603643046dce",
+          "murmur": "1886075293"
+        },
+        "mods/[地毯] fabric-carpet-26.3+v260915.jar": {
+          "size": "1541420",
+          "editable": false,
+          "sha1": "564c46b80e3a98430f0265b0485833f335d94a8d",
+          "murmur": "929871915"
+        },
+        "mods/[实体模型特性] entity_model_features-3.3.16-26.3-fabric.jar": {
+          "size": "686053",
+          "editable": false,
+          "sha1": "66860286e2e3a87e684734d238449401b68e4423",
+          "murmur": "2443377756"
+        },
+        "mods/[实体渲染机制优化] entityculling-fabric-1.12.3-mc26.3.jar": {
+          "size": "1525400",
+          "editable": false,
+          "sha1": "c16a0d4d72857fe7a19dafc9aea51421d0ebe06d",
+          "murmur": "3706242235"
+        },
+        "mods/[实体纹理特性] entity_texture_features-7.2.9-26.3-fabric.jar": {
+          "size": "808641",
+          "editable": false,
+          "sha1": "8b7ee448cbc708fc23eec9b1dca90d5fd71b2c64",
+          "murmur": "141985492"
+        },
+        "mods/[平滑滚动] smoothscroll-3.0.2.jar": {
+          "size": "105508",
+          "editable": false,
+          "sha1": "d223721f6d105599b08651f22551df8551fbf062",
+          "murmur": "2544310325"
+        },
+        "mods/[平滑转移] smoothswapping-0.9.11-26.3-fabric.jar": {
+          "size": "67614",
+          "editable": false,
+          "sha1": "2c58662fe1873bb084cfd949e69ce66e232998cb",
+          "murmur": "1968614439"
+        },
+        "mods/[文本占位符 API] placeholder-api-3.2.0+26.3.jar": {
+          "size": "254959",
+          "editable": false,
+          "sha1": "4c455faa6333dbaef72cedbb91fe4a2a03176741",
+          "murmur": "1566414799"
+        },
+        "mods/[更多动画] notenoughanimations-fabric-1.12.8-mc26.3.jar": {
+          "size": "1869541",
+          "editable": false,
+          "sha1": "49559285350cf3f95d255f177439f788797180c3",
+          "murmur": "3939678802"
+        },
+        "mods/[更好的F1重制版] betterf1-fabric-26.3-1.3.jar": {
+          "size": "23045",
+          "editable": false,
+          "sha1": "3ab870e07e7757bd9ce1521fd8123f73e823518d",
+          "murmur": "1982676442"
+        },
+        "mods/[更好的F3] BetterF3-20.0.0-Fabric-26.3.jar": {
+          "size": "719577",
+          "editable": false,
+          "sha1": "418b70684cf0e5a48c861216c86ae97949bc39f7",
+          "murmur": "2700645937"
+        },
+        "mods/[更好的统计信息界面] betterstats-5.10.0-fn-26.3.jar": {
+          "size": "427675",
+          "editable": false,
+          "sha1": "5946913afb4bfb50b1e8e5776302f8f736bae1d5",
+          "murmur": "1743258227"
+        },
+        "mods/[模组菜单] modmenu-21.0.3.jar": {
+          "size": "864145",
+          "editable": false,
+          "sha1": "fbab367242194b331a0b143e668a4bd6a0e30278",
+          "murmur": "3740980069"
+        },
+        "mods/[潜影盒提示框] shulkerboxtooltip-fabric-5.4.3+26.3.jar": {
+          "size": "424841",
+          "editable": false,
+          "sha1": "e81054001c0899e5c0689418f4272977fe6b0bf6",
+          "murmur": "3174931564"
+        },
+        "mods/[物品滚轮] itemscroller-fabric-26.3-0.33.1.jar": {
+          "size": "223938",
+          "editable": false,
+          "sha1": "84a14fbb2894ef06826ac5ff3226d5fc7b370cde",
+          "murmur": "1420320660"
+        },
+        "mods/[物品物理掉落] ItemPhysic_FABRIC_v1.8.18_mc26.3.jar": {
+          "size": "61970",
+          "editable": false,
+          "sha1": "484aa9c6fe141412d2710c1a44ef35ba3aefee2c",
+          "murmur": "2731602014"
+        },
+        "mods/[物理声效重制版] sound-physics-remastered-fabric-1.5.5-26.3.jar": {
+          "size": "205634",
+          "editable": false,
+          "sha1": "10720a0e64351341afced0dbb07cbcda6fb6ec10",
+          "murmur": "3972380530"
+        },
+        "mods/[玉] Jade-mc26.3-Fabric-26.3.5.jar": {
+          "size": "1092685",
+          "editable": false,
+          "sha1": "da61413c586c8918c14e2bbfdc808ce2d56ea9df",
+          "murmur": "1981490667"
+        },
+        "mods/[禁用聊天举报] NoChatReports-FABRIC-MC26.3-v2.21.3.jar": {
+          "size": "226791",
+          "editable": false,
+          "sha1": "ff1da7f333f93dbe46db3f6784ea803e7baddcac",
+          "murmur": "2321076724"
+        },
+        "mods/[禁用资源包兼容性检查] NoPackCompatCheck-0.1.1-fabric-mc26.1+.jar": {
+          "size": "21255",
+          "editable": false,
+          "sha1": "a797f976aecc556f06953606e729ae263fa8b509",
+          "murmur": "3476591000"
+        },
+        "mods/[移除重载界面] rrls-5.3.0+mc.26.3.jar": {
+          "size": "125449",
+          "editable": false,
+          "sha1": "1ce39842832d19c163135d757b864d087c386bac",
+          "murmur": "1480504275"
+        },
+        "mods/[穿牌开箱+] clickthrough-plus-3.6.6-26.3-fabric.jar": {
+          "size": "54926",
+          "editable": false,
+          "sha1": "12a3964c80ce3d6386bc55aa9fba7d71f231d9d0",
+          "murmur": "32362913"
+        },
+        "mods/[简单的语音聊天] voicechat-fabric-2.6.27+26.3.jar": {
+          "size": "5611159",
+          "editable": false,
+          "sha1": "23442735927fe3839650196c0656eb82b0322d87",
+          "murmur": "3862388637"
+        },
+        "mods/[箱子追踪非官方移植版] chesttracker-2.8.4+26.3.jar": {
+          "size": "3450883",
+          "editable": false,
+          "sha1": "0a6f6d0b304e2e705773433cbd829568a2677651",
+          "murmur": "4009889813"
+        },
+        "mods/[经验机制改革] Clumps-fabric-26.3-26.3.2.jar": {
+          "size": "20154",
+          "editable": false,
+          "sha1": "86d6618f772320bb5e66b4696396a450d5cb845e",
+          "murmur": "2990146214"
+        },
+        "mods/[耐久指示器更新版] durabilityviewer-fabric-26.3-1.13.1.jar": {
+          "size": "124034",
+          "editable": false,
+          "sha1": "bbc4699b5b7f76f84a8ea8159f2c7ce4933407a1",
+          "murmur": "3846051580"
+        },
+        "mods/[聊天动画] chatanimation-fabric-1.3.5+mc26.3.jar": {
+          "size": "433526",
+          "editable": false,
+          "sha1": "760a2863d27662b8dcfdf844b495c922fa6a4cae",
+          "murmur": "1429241970"
+        },
+        "mods/[聊天头像] chat_heads-1.3.3-fabric-26.3.jar": {
+          "size": "98703",
+          "editable": false,
+          "sha1": "7c5267b57d813e6394b848cbdecc34c8cebe73bd",
+          "murmur": "3508440336"
+        },
+        "mods/[聊天工具箱] chattools-v2.4.6+26.3-fabric.jar": {
+          "size": "707679",
+          "editable": false,
+          "sha1": "a3d654f8396ff639b9abb24c7035a00bc32987a9",
+          "murmur": "3061022638"
+        },
+        "mods/[聊天补丁] chatpatches-8.0.0+26.3-fabric.jar": {
+          "size": "1542732",
+          "editable": false,
+          "sha1": "c26db971a527dd4b3f7ad3c0f9d16c8ce0e8cd98",
+          "murmur": "26232253"
+        },
+        "mods/[脚步声] PresenceFootsteps-1.14.2+26.3.jar": {
+          "size": "5765845",
+          "editable": false,
+          "sha1": "2176b940b625488197c3d9b896e74640a3dbba56",
+          "murmur": "1383104696"
+        },
+        "mods/[自动钓鱼XPlus版] xplus-autofish-2.0.0-fabric-mc26.3.jar": {
+          "size": "165565",
+          "editable": false,
+          "sha1": "612be7c611f7b38ca164ecae00f1f7fd23cebbe8",
+          "murmur": "596315092"
+        },
+        "mods/[苹果皮] appleskin-fabric-mc26.3-3.0.10.jar": {
+          "size": "180194",
+          "editable": false,
+          "sha1": "3d19e40c5f97186857db98e622c01c2cd0030497",
+          "murmur": "3850832202"
+        },
+        "mods/[资源下载机] Resourcify (26.3-fabric)-1.8.8.jar": {
+          "size": "2894627",
+          "editable": false,
+          "sha1": "e63251bd2e9ca2868cd24945ac7015c1951e077d",
+          "murmur": "2256908867"
+        },
+        "mods/[越肩视角重制] ShoulderSurfing-Fabric-26.3-5.3.1.jar": {
+          "size": "386421",
+          "editable": false,
+          "sha1": "e985bc7235a9854e3bb179299b53241ecdbbe396",
+          "murmur": "685639578"
+        },
+        "mods/[输入法冲突修复] IMBlocker-7.3.4-fabric-26.1.jar": {
+          "size": "204747",
+          "editable": false,
+          "sha1": "086d85903d86b3e24eabce1aa010fe0e79bf2db3",
+          "murmur": "2803159990"
+        },
+        "mods/[迷你HUD] minihud-fabric-26.3-0.41.3.jar": {
+          "size": "949809",
+          "editable": false,
+          "sha1": "bf2aa63ef0dbccebf3c6be89a2b7b5cfa16da2e8",
+          "murmur": "3279567096"
+        },
+        "mods/[钠 · 扩展] sodium-extra-fabric-0.9.5+mc26.3.jar": {
+          "size": "481973",
+          "editable": false,
+          "sha1": "f0201a1b67f3405de7152fec484228db45dcbece",
+          "murmur": "1972312300"
+        },
+        "mods/[钠] sodium-fabric-0.9.2+mc26.3.jar": {
+          "size": "1908068",
+          "editable": false,
+          "sha1": "9acfe851e36f4fb27d7c5baa224e8bd4e0334283",
+          "murmur": "3569614703"
+        },
+        "mods/[铁氧体磁芯] ferritecore-9.0.0-fabric.jar": {
+          "size": "72677",
+          "editable": false,
+          "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc",
+          "murmur": "2963382737"
+        },
+        "mods/[锂] lithium-fabric-0.26.6-mc26.3.jar": {
+          "size": "924614",
+          "editable": false,
+          "sha1": "c76412bbfb645652ca53e5d44c9419b431f18cd0",
+          "murmur": "359130073"
+        },
+        "mods/[键位冲突显示] Controlling-fabric-26.3-26.3.4.jar": {
+          "size": "87230",
+          "editable": false,
+          "sha1": "c08b9b1ab6e5850c869ae4c22aa8205d164f7304",
+          "murmur": "1862937921"
+        },
+        "mods/advancements_reloaded-0.15.1-fabric-26.3.jar": {
+          "size": "336560",
+          "editable": false,
+          "sha1": "dbb80c565e0f64b1258cf814cb403d4cad768798",
+          "murmur": "663248503"
+        },
+        "mods/animatica-0.7.1+beta.1+26.3-fabric.jar": {
+          "size": "132605",
+          "editable": false,
+          "sha1": "c2166e54af3929f842dbd5918c0056566184b527",
+          "murmur": "4085672354"
+        },
+        "mods/architectury-fabric-22.1.7.jar": {
+          "size": "652866",
+          "editable": false,
+          "sha1": "7dbb13532bb41ec0d8ed3ff541a440260f1bbd1a",
+          "murmur": "2959654911"
+        },
+        "mods/asphodel_api-1.4.3-26.3-fabric.jar": {
+          "size": "446648",
+          "editable": false,
+          "sha1": "2c0249e6617ac1159b9641f4a614320628369e4e",
+          "murmur": "2783630475"
+        },
+        "mods/authme-fabric-9.3.0+26.3.jar": {
+          "size": "1539994",
+          "editable": false,
+          "sha1": "14e35002fa459a8adaf929876aa7f9c774380408",
+          "murmur": "1936172357"
+        },
+        "mods/autoreconnectrf-fabric-3.104.0+26.3.jar": {
+          "size": "106490",
+          "editable": false,
+          "sha1": "6a9138be2ef2812d83faddda91615ae5146d2094",
+          "murmur": "709788312"
+        },
+        "mods/azusa-1.0.53-public-263.jar": {
+          "size": "2760099",
+          "editable": false,
+          "sha1": "1b00c653873a0b831174b48348b86d607c19b768",
+          "murmur": "1819024613"
+        },
+        "mods/bbe-fabric-1.4.0+mc26.3-mod.jar": {
+          "size": "207605",
+          "editable": false,
+          "sha1": "ef6cb9b2a7c2074e35a5994953f773e043070df3",
+          "murmur": "3480574215"
+        },
+        "mods/bettertab-2.3.0+26.3.jar": {
+          "size": "53688",
+          "editable": false,
+          "sha1": "e5c622d5655039f885612190dce5ecb818b353b5",
+          "murmur": "2279667664"
+        },
+        "mods/capes-1.5.10+26.3.jar": {
+          "size": "78113",
+          "editable": false,
+          "sha1": "87e14543620887cab4f055ad8d033c165b9fc5b8",
+          "murmur": "2286138924"
+        },
+        "mods/caxton-fabric-26.3-1.2.0-alpha.3.jar": {
+          "size": "5317424",
+          "editable": false,
+          "sha1": "23f0d30bac2af9fb601fccbe6206c00f82c1aaf0",
+          "murmur": "2294114362"
+        },
+        "mods/caxton_extra-1.0.0.jar": {
+          "size": "11879",
+          "editable": false,
+          "sha1": "bc61cbb5c4c74abcffb81dfe1a4c727304cdf112",
+          "murmur": "3566406941"
+        },
+        "mods/chord-fabric-0.8.1.jar": {
+          "size": "181462",
+          "editable": false,
+          "sha1": "070e183044d1e624625424795bda868ec6e04742",
+          "murmur": "3639258274"
+        },
+        "mods/cloth-config-fabric-26.3.161.jar": {
+          "size": "1135028",
+          "editable": false,
+          "sha1": "60a093c15cd1a4c9791648445f06cf1af5c6b35a",
+          "murmur": "2305650938"
+        },
+        "mods/commandtiles-fabric-26.3-0.2.0-alpha.2+26.3.jar": {
+          "size": "146586",
+          "editable": false,
+          "sha1": "60de8a50562473310b68e7b2fd2d825b62640d0f",
+          "murmur": "3626107920"
+        },
+        "mods/configureddefaults-v26.3.0-mc26.3.x+fabric.jar": {
+          "size": "22924",
+          "editable": false,
+          "sha1": "7ef2dcf334981926798c1bc72eed854dcdd702f1",
+          "murmur": "3856759794"
+        },
+        "mods/continuity-3.0.1+26.3.jar": {
+          "size": "1002033",
+          "editable": false,
+          "sha1": "63d51781b2c87e3b4b4ca98a133db8c98d3f2afb",
+          "murmur": "1805167161"
+        },
+        "mods/controlify-4.0.0+mc26.3-universal.jar": {
+          "size": "7567649",
+          "editable": false,
+          "sha1": "d76c7aad99894aef133c0d4b930da1fd96b7bf50",
+          "murmur": "3420204635"
+        },
+        "mods/cozytips-fabric-26.3-1.4.0.jar": {
+          "size": "16616",
+          "editable": false,
+          "sha1": "8884ad438f57845aad711c71c2fb736db0ec58f6",
+          "murmur": "3602656389"
+        },
+        "mods/cupboard-fabric-26.3-4.2.jar": {
+          "size": "38725",
+          "editable": false,
+          "sha1": "a3d53b259c44513fd27d1a1ccc998824c574c0c2",
+          "murmur": "1006549335"
+        },
+        "mods/easegui-fabric-1.0.0+26.3.jar": {
+          "size": "279437",
+          "editable": false,
+          "sha1": "af65d493c870579dfd8a285230f2ffc22bf0c9ad",
+          "murmur": "4169963775"
+        },
+        "mods/emergency_exit-fabric-0.1.5+26.3.jar": {
+          "size": "193284",
+          "editable": false,
+          "sha1": "9cf7187e25a0959b4e0e69dac8979579b73913b9",
+          "murmur": "4094427477"
+        },
+        "mods/exitdiag-1.0.0.jar": {
+          "size": "2609",
+          "editable": false,
+          "sha1": "cd27cdfac53d1a193d346a7500e7e726b977e24a",
+          "murmur": "3065332014"
+        },
+        "mods/extrasounds-3.0.1+26.3-build.1.jar": {
+          "size": "608009",
+          "editable": false,
+          "sha1": "1508e513d0dd14ddb151e9c795f54f6c87cb3346",
+          "murmur": "4140508899"
+        },
+        "mods/fabric-api-0.169.0+26.3.jar": {
+          "size": "1830910",
+          "editable": false,
+          "sha1": "c44058a55280aea963774abe2861bdb21a22620f",
+          "murmur": "3420029509"
+        },
+        "mods/fabric-language-kotlin-1.14.4-kotlin.2.5.0.jar": {
+          "size": "8344584",
+          "editable": false,
+          "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b",
+          "murmur": "3598486958"
+        },
+        "mods/flashbackfix-1.0.0-263.jar": {
+          "size": "2155",
+          "editable": false,
+          "sha1": "eae6c6165ccde1338bab4744d56895a0aad1eee5",
+          "murmur": "2678856896"
+        },
+        "mods/fwa+26.3-1.3.12.jar": {
+          "size": "223260",
+          "editable": false,
+          "sha1": "7509101d010c9780fdae2ac239574983bdba5b9d",
+          "murmur": "2137538480"
+        },
+        "mods/fzzy_config-0.7.7+fix3+26.3.jar": {
+          "size": "2375413",
+          "editable": false,
+          "sha1": "373b6365bb9f447d2810c151ec2f698ee789366f",
+          "murmur": "4229460235"
+        },
+        "mods/halfmasa-1.10.0-mc26.3.jar": {
+          "size": "1852558",
+          "editable": false,
+          "sha1": "3e81bfda90f55a0a16518f24acb6201ef3f6ff82",
+          "murmur": "1556034817"
+        },
+        "mods/immersive-hotbar-1.4.0.alpha.1-26.3.jar": {
+          "size": "233456",
+          "editable": false,
+          "sha1": "78950619fd0980a17d7a7efe8d7f119c44ef5ee3",
+          "murmur": "2323755348"
+        },
+        "mods/instance-mover-fabric-v26-1.1.4.jar": {
+          "size": "440389",
+          "editable": false,
+          "sha1": "bfb5f9047b91a3f0f99b1b8a2ff9e1b7a9c8a01d",
+          "murmur": "3392717005"
+        },
+        "mods/iris-fabric-1.11.7+mc26.3.jar": {
+          "size": "2850938",
+          "editable": false,
+          "sha1": "fa03640ba1e4ef2f7ae3619c6373a06e46d0ba2c",
+          "murmur": "3616488649"
+        },
+        "mods/join-actions-1.6-26.3.jar": {
+          "size": "42377",
+          "editable": false,
+          "sha1": "6230ec0f2cf61bd04b1e71156e7a4f43c56bf102",
+          "murmur": "418275344"
+        },
+        "mods/language-reload-1.7.8+26.3.jar": {
+          "size": "79325",
+          "editable": false,
+          "sha1": "e6fd2df83d1d3d0f352a7e45eaf76f4551c136f2",
+          "murmur": "928964795"
+        },
+        "mods/libIPN-fabric-26.3-6.9.0.jar": {
+          "size": "640902",
+          "editable": false,
+          "sha1": "f989cd24ace83f73db6bfcf704cab99ad6d53d10",
+          "murmur": "3748175564"
+        },
+        "mods/litematica-fabric-26.3-0.29.2.jar": {
+          "size": "1991965",
+          "editable": false,
+          "sha1": "84ebbdc2d94b891ad91a85927386147eaf2537bc",
+          "murmur": "1897572634"
+        },
+        "mods/litematica-printer-EMT.jar": {
+          "size": "11781918",
+          "editable": false,
+          "sha1": "763888501fc229cdacf7aee2d7ee7ae3baa643c2",
+          "murmur": "800125395"
+        },
+        "mods/litematicafastmove-1.0.2+26.3.jar": {
+          "size": "378866",
+          "editable": false,
+          "sha1": "ccfd5cefc0cf03d0c14adc0e1662d1a290ce06f3",
+          "murmur": "4092313733"
+        },
+        "mods/malilib-fabric-26.3-0.30.3.jar": {
+          "size": "2122947",
+          "editable": false,
+          "sha1": "410c5f8cd9ba4562ad4100a2fc0d4588d34e6b0b",
+          "murmur": "3470636213"
+        },
+        "mods/mapmipmapmod-1.3.0+26.3.jar": {
+          "size": "36964",
+          "editable": false,
+          "sha1": "9bdc01b48a85f102fc7b2f9cd5174d7a71253294",
+          "murmur": "1756311959"
+        },
+        "mods/mcedia-mtv-allinone-versionpack-1.4.9.jar": {
+          "size": "35295553",
+          "editable": false,
+          "sha1": "a6ff68bdadee008f8e311e67a6455f8252fc9be2",
+          "murmur": "4040771730"
+        },
+        "mods/mezz_config-26.3-fabric-0.7.3.jar": {
+          "size": "390537",
+          "editable": false,
+          "sha1": "cecbdeaeee017ec935fae163a37bad6bbe5ee17b",
+          "murmur": "3225871184"
+        },
+        "mods/modernfix-5.27.21-build.1.jar": {
+          "size": "1180570",
+          "editable": false,
+          "sha1": "a5d4217e63555d6076ee123128acec89bdfb4682",
+          "murmur": "549792003"
+        },
+        "mods/netprodis-2.0.0+26.1.jar": {
+          "size": "27528",
+          "editable": false,
+          "sha1": "4661a796b1d06a0bd0bbc77bc5f451bdebc7c503",
+          "murmur": "3105240452"
+        },
+        "mods/no-telemetry-1.10.0.jar": {
+          "size": "96316",
+          "editable": false,
+          "sha1": "3d52342f5825d01dda6661ef7116cdbacbe49746",
+          "murmur": "1708282148"
+        },
+        "mods/packed_packs-fabric-2.5.0+26.3.jar": {
+          "size": "1007715",
+          "editable": false,
+          "sha1": "2edcd150df4145a52b5b31dcde75770711e88bb2",
+          "murmur": "3254037047"
+        },
+        "mods/peek-fabric-1.6.2+26.3.jar": {
+          "size": "679010",
+          "editable": false,
+          "sha1": "0bc7455e63daddf6e2ac92f9b58f3470ac3b0001",
+          "murmur": "1821145679"
+        },
+        "mods/punchy-3.2c-fabric-26.3.jar": {
+          "size": "4798725",
+          "editable": false,
+          "sha1": "00a795c84075d945bb5417c50461439379dce70f",
+          "murmur": "1228442769"
+        },
+        "mods/quickcraft-mc26.3-1.0.6.jar": {
+          "size": "2124838",
+          "editable": false,
+          "sha1": "6c592946dc69055ca708fdebee0444505f047701",
+          "murmur": "2150474297"
+        },
+        "mods/resourcepackchecker-fabric-1.2.2+26.3.jar": {
+          "size": "220338",
+          "editable": false,
+          "sha1": "ce97f5fe908011cbb2d0a9bec59288e7e50b2cea",
+          "murmur": "2155080917"
+        },
+        "mods/scoreboardoverhaul-1.5.1-mc26.3.jar": {
+          "size": "8004144",
+          "editable": false,
+          "sha1": "9baa8b25581b040d565f7198c34eccbc70235dfc",
+          "murmur": "2304964893"
+        },
+        "mods/serverpingerfixer+26.1-1.1.1.jar": {
+          "size": "6440",
+          "editable": false,
+          "sha1": "38caf552fa0b3cbde8e9becbcb39cf147fee4844",
+          "murmur": "2688394088"
+        },
+        "mods/servux-fabric-26.3-0.12.3.jar": {
+          "size": "941224",
+          "editable": false,
+          "sha1": "381c6eea86459b88d665ea412e92fb421bffbe80",
+          "murmur": "2698497125"
+        },
+        "mods/shutdownfix-1.0.0.jar": {
+          "size": "2176",
+          "editable": false,
+          "sha1": "1fdaa7fc7ea7e4195d9b1381e22825815344a07f",
+          "murmur": "2664867120"
+        },
+        "mods/soundcontroller-fabric-1.4.1-mc26.3.jar": {
+          "size": "147756",
+          "editable": false,
+          "sha1": "2ba3dc78e0161e09274c37d85f49f29d39cfbe2d",
+          "murmur": "3656031233"
+        },
+        "mods/spu-1.10+26.1.jar": {
+          "size": "23621",
+          "editable": false,
+          "sha1": "91fd0afbe3b955171caa327348cb0f519be70a43",
+          "murmur": "3825897946"
+        },
+        "mods/status-effect-bars-1.0.12.jar": {
+          "size": "44942",
+          "editable": false,
+          "sha1": "f29719c3101ebe009dae76bca5215cf7482f8b9c",
+          "murmur": "3200167089"
+        },
+        "mods/stickwood-1.0.0-263.jar": {
+          "size": "1461",
+          "editable": false,
+          "sha1": "aa78f28531ba6dd391f5814ff14b86948e3da064",
+          "murmur": "3268542508"
+        },
+        "mods/structure_layout_optimizer-1.1.5+26.3-fabric.jar": {
+          "size": "103483",
+          "editable": false,
+          "sha1": "281bb7a953fe41c5ed06380e75da98409ce27f90",
+          "murmur": "3682623604"
+        },
+        "mods/tcdcommons-5.10.0-fn-26.3.jar": {
+          "size": "542496",
+          "editable": false,
+          "sha1": "7ef5511f79cbae7ec69f8b611e4b187a03377439",
+          "murmur": "1931094669"
+        },
+        "mods/tobyscamera-0.2.14+build.29+mc26.3.jar": {
+          "size": "124688",
+          "editable": false,
+          "sha1": "5e235d200c0c90778c094fba3b9190fbfcff34ae",
+          "murmur": "641484030"
+        },
+        "mods/tweakermore-v3.33.3-beta.1-mc26.3.jar": {
+          "size": "1015939",
+          "editable": false,
+          "sha1": "019cb787486e0c8781dc4f2758ab0422aef40e02",
+          "murmur": "2917933582"
+        },
+        "mods/tweakeroo-fabric-26.3-0.30.2.jar": {
+          "size": "712666",
+          "editable": false,
+          "sha1": "de58fe9c8134d2cd594308a07ed3f8e82e272ab6",
+          "murmur": "199484440"
+        },
+        "mods/visual-keymap-26.3-1.5.0+26.3-hotfix1.jar": {
+          "size": "76587",
+          "editable": false,
+          "sha1": "05818db8df026e67783c435a8ac65cb7916ff8b7",
+          "murmur": "3423124411"
+        },
+        "mods/voxy-0.2.20-beta.jar": {
+          "size": "12668812",
+          "editable": false,
+          "sha1": "a0efa54716b0fcbf4075cc18f4dbfbdc3b0cf305",
+          "murmur": "2669666461"
+        },
+        "mods/xplus-keyhints-1.2.0-fabric-mc26.3.jar": {
+          "size": "2620856",
+          "editable": false,
+          "sha1": "da7bba2587b31f086937937f2e33614a0f299e3c",
+          "murmur": "2728540698"
+        },
+        "mods/yet_another_config_lib_v3-3.9.12-26.3-fabric.jar": {
+          "size": "1127152",
+          "editable": false,
+          "sha1": "f653be8298b329fb5c9a46b79a3116f62359e500",
+          "murmur": "1669978564"
+        },
+        "mods/yuisync-0.1.2-26.3.jar": {
+          "size": "1014906",
+          "editable": false,
+          "sha1": "123f8d0bdfdc0a5c9d94cebaee5fb08c7b6598d4",
+          "murmur": "423081815"
+        },
+        "mods/zconfig-1.0.0+26.x.jar": {
+          "size": "405423",
+          "editable": false,
+          "sha1": "91dab4f25559cf79d493177fbe0a50c4083a27cb",
+          "murmur": "1511252363"
+        },
+        "mods/zfastnoise-1.1.3-26.3.jar": {
+          "size": "47956",
+          "editable": false,
+          "sha1": "6952f99e597dfc670bd35fde4d3e85dc1638bbfa",
+          "murmur": "2064580579"
+        },
+        "mods/zoomify-2.17.2+mc26.3-universal.jar": {
+          "size": "580221",
+          "editable": false,
+          "sha1": "e32d4b48c0e07cc38056594836834f5cafd5cbc9",
+          "murmur": "495848796"
+        }
+      }
+    }
+  }
+}
