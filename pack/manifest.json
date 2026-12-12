@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.2.7",
-    "generated":  "2026-12-13T06:00:58Z",
+    "version":  "0.2.8",
+    "generated":  "2026-12-13T06:18:08Z",
     "remove":  [
                    "mods/maumm-0.1.0.jar",
                    "mods/instance-mover-fabric-v26-1.1.4.jar",
@@ -10,7 +10,8 @@
                    "mods/maumm-0.1.2.jar",
                    "mods/maumm-0.1.3.jar",
                    "mods/maumm-0.1.4.jar",
-                   "mods/maumm-0.1.5.jar"
+                   "mods/maumm-0.1.5.jar",
+                   "mods/exitdiag-1.0.0.jar"
                ],
     "files":  [
                   {
@@ -522,12 +523,6 @@
                       "sha256":  "8ade0e4cf4767a98e4541fa9ee6e3197d3f9e8cd2b84b2911ee7f3b2308dddfd",
                       "size":  193284,
                       "url":  "https://sd-dt.github.io/pack/mods/emergency_exit-fabric-0.1.5%2B26.3.jar"
-                  },
-                  {
-                      "path":  "mods/exitdiag-1.0.0.jar",
-                      "sha256":  "4a6cab236e1c30aba2f77776bd7c88eeabbcec8893ee3c264c24b535d44d4647",
-                      "size":  2609,
-                      "url":  "https://sd-dt.github.io/pack/mods/exitdiag-1.0.0.jar"
                   },
                   {
                       "path":  "mods/extrasounds-3.0.1+26.3-build.1.jar",
