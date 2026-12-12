@@ -2,6 +2,11 @@
     "name":  "Azusa_march3_dt-26.3",
     "version":  "0.2.1",
     "generated":  "2026-12-13T04:44:18Z",
+    "remove":  [
+                   "mods/maumm-0.1.0.jar",
+                   "mods/instance-mover-fabric-v26-1.1.4.jar",
+                   "mods/MuoniumPlayer-26.3-fabric-2.7.4.jar"
+               ],
     "files":  [
                   {
                       "path":  "mods/[3D 皮肤层] skinlayers3d-fabric-1.12.0-mc26.3.jar",
