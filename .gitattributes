@@ -1,0 +1,3 @@
+# 资源对象必须按原始字节提交，禁止任何行尾转换（否则 sha256 与清单不符）
+pack/assets/** -text
+pack/mods/**   -text
