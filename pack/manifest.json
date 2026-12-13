@@ -1,8 +1,10 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.3.0",
-    "generated":  "2026-12-13T15:37:06Z",
+    "version":  "0.3.1",
+    "generated":  "2026-12-13T15:41:43Z",
     "remove":  [
+                   "mods/maumm-0.2.2.jar",
+                   "mods/instance-mover-fabric-v26-1.2.1.jar",
                    "mods/maumm-0.2.1.jar",
                    "mods/instance-mover-fabric-v26-1.2.0.jar",
                    "mods/maumm-0.1.6.jar",
@@ -907,10 +909,10 @@
                       "url":  "https://sd-dt.github.io/pack/mods/flashbackfix-1.0.0-263.jar"
                   },
                   {
-                      "path":  "mods/instance-mover-fabric-v26-1.2.1.jar",
-                      "sha256":  "808662eef77742b3c7dd72529e37a053c1b0536d9e541684766babc4e21997a5",
-                      "size":  450947,
-                      "url":  "https://sd-dt.github.io/pack/mods/instance-mover-fabric-v26-1.2.1.jar"
+                      "path":  "mods/instance-mover-fabric-v26-1.2.2.jar",
+                      "sha256":  "839b912ba1d03002da78b14d960d7d1dd833470571ec800f62b6be80ba294924",
+                      "size":  451011,
+                      "url":  "https://sd-dt.github.io/pack/mods/instance-mover-fabric-v26-1.2.2.jar"
                   },
                   {
                       "path":  "mods/guiscaleoddfix-1.0.0-263.jar",
@@ -925,10 +927,10 @@
                       "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.0.0-263.jar"
                   },
                   {
-                      "path":  "mods/maumm-0.2.2.jar",
-                      "sha256":  "0d176b40aaf4a164a1ed0f99b82eec198041f804585595d16926e28d5626fa01",
-                      "size":  69730,
-                      "url":  "https://sd-dt.github.io/pack/mods/maumm-0.2.2.jar"
+                      "path":  "mods/maumm-0.2.3.jar",
+                      "sha256":  "6bfbbb9348dae97e253665970f7690f6d3c56933cc4ede177563330d11bf8475",
+                      "size":  69795,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-0.2.3.jar"
                   }
               ]
 }
