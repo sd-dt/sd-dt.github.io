@@ -1,8 +1,9 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.3.3",
-    "generated":  "2026-12-13T16:07:52Z",
+    "version":  "0.3.4",
+    "generated":  "2026-12-13T16:11:26Z",
     "remove":  [
+                   "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
                    "mods/maumm-0.2.3.jar",
                    "mods/maumm-0.2.2.jar",
@@ -929,10 +930,10 @@
                       "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.0.0-263.jar"
                   },
                   {
-                      "path":  "mods/maumm-pack-0.2.4.jar",
-                      "sha256":  "f4c62164129bc5096d61498ebfcc02fa4923f4808167110c54ed418e47f45252",
-                      "size":  70796,
-                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.2.4.jar"
+                      "path":  "mods/maumm-pack-0.2.5.jar",
+                      "sha256":  "b520098be3a0dbcebd8694c5b7d77e490df9ceeed588aa3e45d269975e736b13",
+                      "size":  71522,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.2.5.jar"
                   }
               ]
 }
