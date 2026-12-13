@@ -1,0 +1,7 @@
+{
+  "hudX": 4,
+  "hudY": 4,
+  "cruiseY": 1000,
+  "flightRenderDistance": 8,
+  "_comment": "hudX/hudY：左上角进度文字的像素偏移（向右/向下）。cruiseY：巡航高度。flightRenderDistance：飞行期间临时压到的渲染距离，0=不改。指令：/chunkyfly hud|cruise|rd"
+}

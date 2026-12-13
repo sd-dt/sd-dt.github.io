@@ -1,0 +1,306 @@
+{
+  "litematica_printer": {
+    "workingSwitch": false,
+    "modeSwitch": "single",
+    "printerMode": "printer",
+    "print": false,
+    "mine": true,
+    "fill": false,
+    "fluid": true,
+    "workRange": 20,
+    "iterationTimeLimit": 8,
+    "verifierOptimized": false,
+    "renderHud": true,
+    "printerLagCheck": true,
+    "printerLagCheckMax": 20,
+    "checkPlayerInteractionRange": true,
+    "printerIteratorShape": "cube",
+    "printerIteratorMode": "xzy",
+    "printerXAxisReverse": false,
+    "printerYAxisReverse": false,
+    "printerZAxisReverse": true,
+    "moveAdaptiveIteration": true,
+    "motionAheadBlocks": 3,
+    "printerAutoDisable": true,
+    "printerAutoEnable": false,
+    "debugOutput": false,
+    "handRestockShulkerCompat": true,
+    "quickShulker": true,
+    "quickShulkerMaxStacks": 1,
+    "quickShulkerCooldown": 0,
+    "unlockBeaconEffects": false,
+    "tweakerooAngelBlockMayBuild": false,
+    "renderOnlyBlocks": false,
+    "renderOnlyBlockList": [],
+    "printCloudStoreRefill": false,
+    "printCloudStoreManualRefill": true,
+    "printCloudStoreMiddleClickForce": false,
+    "printCloudStoreRefillCooldown": 10,
+    "printCloudStoreRefillAmount": 1,
+    "refillScrollReverse": false,
+    "syncInventoryCheck": false,
+    "syncInventoryCrafter": true,
+    "syncPacketLimit": 16,
+    "syncInventoryColor": "#4CFF4CE6",
+    "syncHighlightRenderDistance": 64,
+    "syncInventoryThroughBlocks": false,
+    "eat": "off",
+    "eatHungerThreshold": 14,
+    "eatBlacklist": [
+      "minecraft:rotten_flesh",
+      "minecraft:golden_apple",
+      "minecraft:enchanted_golden_apple",
+      "minecraft:beef",
+      "minecraft:porkchop",
+      "minecraft:chicken",
+      "minecraft:mutton",
+      "minecraft:rabbit",
+      "minecraft:cod",
+      "minecraft:salmon",
+      "minecraft:tropical_fish",
+      "minecraft:potato",
+      "minecraft:pufferfish",
+      "minecraft:suspicious_stew",
+      "minecraft:chorus_fruit",
+      "minecraft:poisonous_potato",
+      "minecraft:spider_eye"
+    ],
+    "eatHurtCancelCooldown": 7,
+    "eatOperationCooldown": 0,
+    "printScanAutoWalk": false,
+    "ghastPathfind": false,
+    "pathNearestTarget": true,
+    "goScanExtraBlocks": false,
+    "goScanWrongBlocks": false,
+    "pathTargetCandidateLimit": 32,
+    "walkScanWhitelist": false,
+    "walkScanWhitelistList": [
+      "玻璃"
+    ],
+    "printScanSectionOrder": "zxy",
+    "printScanXReverse": true,
+    "printScanYReverse": false,
+    "printScanZReverse": true,
+    "goTimeLimit": 2000,
+    "goCostLimitFactor": 32,
+    "goHeuristicWeight": 1.0,
+    "goMaxFall": 3,
+    "goGhastCostOrtho": 1.0,
+    "goGhastCostDiag2": 1.41421356,
+    "goGhastCostDiag3": 1.7320508,
+    "goGhastAscendMult": 8,
+    "goGhastDescendMult": 8,
+    "goGhastWallPenalty": 6.0,
+    "goGhastVertLateWeight": 0.2,
+    "goGhastWaypointTimeout": 30.0,
+    "goGhastTurnPenalty": 0.0,
+    "goWalkCost": 4.633,
+    "goWalkDiagonalCost": 6.552,
+    "goJumpUpCost": 9.633,
+    "goWaterCost": 9.091,
+    "goLadderCost": 0.1,
+    "goLadderExitCost": 12.511,
+    "goParkourCost": 12.0,
+    "goSprintCost": 3.564,
+    "goMaxSpeed": 5.7,
+    "goForceSprint": true,
+    "goTakeoverView": false,
+    "goViewOffset": 45,
+    "goDeviationStop": true,
+    "goDeviationDistance": 1,
+    "goWaypointTimeout": 30.0,
+    "simiao": false,
+    "donotclickA": false,
+    "donotclickB": false,
+    "openScreen": {
+      "keys": "Z,Y"
+    },
+    "workingSwitchHotkey": {
+      "keys": "BACKSPACE"
+    },
+    "closeAllMode": {
+      "keys": ""
+    },
+    "switchPrinterMode": {
+      "keys": ""
+    },
+    "printHotkey": {
+      "keys": ""
+    },
+    "mineHotkey": {
+      "keys": ""
+    },
+    "fillHotkey": {
+      "keys": ""
+    },
+    "fluidHotkey": {
+      "keys": ""
+    },
+    "bedrock": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "printIceForWaterHotkey": {
+      "keys": ""
+    },
+    "scanAutoWalkHotkey": {
+      "keys": ""
+    },
+    "syncInventory": {
+      "keys": ""
+    },
+    "refillAmountAdjust": {
+      "keys": "LEFT_SHIFT,B"
+    },
+    "printSelectionType": "renderLayer",
+    "printSkip": false,
+    "printSkipList": [],
+    "printScanWhitelist": false,
+    "printScanWhitelistList": [
+      "玻璃"
+    ],
+    "printReplace": false,
+    "printReplaceableList": [
+      "minecraft:snow",
+      "minecraft:lava",
+      "minecraft:water",
+      "minecraft:bubble_column",
+      "minecraft:short_grass"
+    ],
+    "printIceForWater": true,
+    "printWaterBucket": false,
+    "printFillCauldron": false,
+    "printSafelyObserver": true,
+    "printAutoStripLogs": false,
+    "printAutoTuning": false,
+    "printSubstitutePlacement": true,
+    "printSubstituteList": [
+      "泥土：草方块",
+      "tube_coral:dead_tube_coral",
+      "tube_coral_block:dead_tube_coral_block",
+      "tube_coral_fan:dead_tube_coral_fan",
+      "tube_coral_wall_fan:dead_tube_coral_wall_fan",
+      "brain_coral:dead_brain_coral",
+      "brain_coral_block:dead_brain_coral_block",
+      "brain_coral_fan:dead_brain_coral_fan",
+      "brain_coral_wall_fan:dead_brain_coral_wall_fan",
+      "bubble_coral:dead_bubble_coral",
+      "bubble_coral_block:dead_bubble_coral_block",
+      "bubble_coral_fan:dead_bubble_coral_fan",
+      "bubble_coral_wall_fan:dead_bubble_coral_wall_fan",
+      "fire_coral:dead_fire_coral",
+      "fire_coral_block:dead_fire_coral_block",
+      "fire_coral_fan:dead_fire_coral_fan",
+      "fire_coral_wall_fan:dead_fire_coral_wall_fan",
+      "horn_coral:dead_horn_coral",
+      "horn_coral_block:dead_horn_coral_block",
+      "horn_coral_fan:dead_horn_coral_fan",
+      "horn_coral_wall_fan:dead_horn_coral_wall_fan"
+    ],
+    "printAutoFillComposter": true,
+    "printAutoFillComposterWhitelist": [],
+    "printBonemealCrops": false,
+    "printBonemealCropsClicks": 10,
+    "printOnlyEmptyShulker": true,
+    "printShulkerAfterOrdinary": true,
+    "printSkipShulker": false,
+    "printRepairRailShape": false,
+    "printReserveItems": false,
+    "printReserveItemCount": 1,
+    "placeUsePacket": true,
+    "printSound": true,
+    "easyPlaceProtocol": false,
+    "placeInAir": true,
+    "printForcedSneak": false,
+    "printFastDirectionalPlacement": true,
+    "placeDefaultDirection": "down",
+    "placeInterval": 1,
+    "placeBlocksPerTick": 64,
+    "placeSameItemFirst": true,
+    "itemSwitchInterval": 0,
+    "placeCooldown": 8,
+    "printFallingBlockCheck": false,
+    "mineSelectionType": "abovePlayer",
+    "excavateLimiter": "custom",
+    "excavateLimit": "none",
+    "excavateWhitelist": [
+      "陶瓦"
+    ],
+    "excavateBlacklist": [
+      "信标",
+      "宝库",
+      "试炼刷怪笼",
+      "",
+      "钻石矿",
+      "黑曜石"
+    ],
+    "breakInterval": 0,
+    "breakBlocksPerTick": 128,
+    "breakParallel": false,
+    "breakUsePacket": true,
+    "breakSound": false,
+    "breakCheckHardness": true,
+    "breakVeilToggle": true,
+    "breakVeilList": [
+      "铁块",
+      "白色染色玻璃",
+      "玻璃",
+      "哭泣的黑曜石",
+      "黑曜石"
+    ],
+    "breakUseDelayedDestroy": false,
+    "breakAvoidFluid": false,
+    "breakFluidList": [
+      "下界传送门",
+      "minecraft:water",
+      "minecraft:lava"
+    ],
+    "breakFluidStrategy": "fiveFaces",
+    "breakAvoidSupport": false,
+    "breakNonBlocking": true,
+    "breakCooldown": 3,
+    "breakProgressThreshold": 100,
+    "breakLimiter": "custom",
+    "breakLimit": "none",
+    "breakWhitelist": [
+      "石头",
+      "下界岩",
+      "玄武岩",
+      "黑石",
+      "下界石英矿石",
+      "下界金矿石"
+    ],
+    "breakBlacklist": [
+      "哭泣的黑曜石",
+      "宝库",
+      "试炼刷怪笼"
+    ],
+    "printBreakWrongBlock": false,
+    "printBreakExtraBlock": false,
+    "printBreakWrongStateBlock": false,
+    "bedrockLimitMax": 4,
+    "bedrockBlockList": [
+      "minecraft:bedrock"
+    ],
+    "fillSelectionType": "selection",
+    "fillBlockMode": "blocklist",
+    "fillBlockList": [
+      "玻璃"
+    ],
+    "fillModeFacing": "east",
+    "fluidSelectionType": "selection",
+    "fluidIncludeTouchingSelection": false,
+    "fluidModeFillFlowing": false,
+    "fluidReplaceBlockList": [
+      "石头",
+      "深板岩",
+      "海绵"
+    ],
+    "fluidList": [
+      "minecraft:water",
+      "minecraft:lava"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "name": "Minecraft服务器",
+      "ip": "mc.zenoxs.cn",
+      "normalizedName": "Minecraft服务器",
+      "normalizedIp": "mc.zenoxs.cn:25565",
+      "file": "3562aa81c85aa81034b6f37840d44db2b60f1381773187d56fdcd7436db1bf1d.png",
+      "updatedAt": 1797084064395
+    },
+    {
+      "name": "Minecraft服务器",
+      "ip": "yd.zenoxs.cn",
+      "normalizedName": "Minecraft服务器",
+      "normalizedIp": "yd.zenoxs.cn:25565",
+      "file": "4e16b917c1ab83b7f8d80dc0e460c778e27cb66b50a132675eb7108d8fc99e6c.png",
+      "updatedAt": 1795436427533
+    }
+  ]
+}

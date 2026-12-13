@@ -1,0 +1,248 @@
+{
+  "version": 3,
+  "modules": {
+    "clicker": {
+      "attack": true,
+      "attack_mode": "CLICK",
+      "attack_only_while_held": false,
+      "attack_rate": "INTERVAL",
+      "attack_interval": 1,
+      "attack_cps": 10,
+      "attack_hold": 0,
+      "attack_pause": 10,
+      "attack_jitter": 0,
+      "attack_jitter_type": "NATURAL",
+      "attack_key": "",
+      "attack_cooldown": true,
+      "attack_target": "ENTITIES",
+      "weapon_only": false,
+      "pause_while_using": true,
+      "looting_swap": false,
+      "use": false,
+      "use_mode": "CLICK",
+      "use_only_while_held": false,
+      "use_rate": "INTERVAL",
+      "use_interval": 4,
+      "use_cps": 5,
+      "use_hold": 0,
+      "use_pause": 10,
+      "use_jitter": 0,
+      "use_jitter_type": "NATURAL",
+      "use_key": "",
+      "jump": false,
+      "jump_mode": "CLICK",
+      "jump_only_while_held": false,
+      "jump_rate": "INTERVAL",
+      "jump_interval": 10,
+      "jump_cps": 2,
+      "jump_hold": 0,
+      "jump_pause": 10,
+      "jump_jitter": 0,
+      "jump_jitter_type": "NATURAL",
+      "jump_key": "",
+      "start_delay": 0,
+      "background": true,
+      "lock_camera": false,
+      "safe_inventory": false,
+      "attack_limit": 0,
+      "time_limit": 0
+    },
+    "target_filter": {
+      "enabled": true,
+      "key": "",
+      "players": true,
+      "hostile": true,
+      "neutral": true,
+      "passive": true,
+      "other": true,
+      "ignore_babies": false,
+      "ignore_named": true,
+      "ignore_pets": true,
+      "ignore_invisible": false
+    },
+    "safety": {
+      "enabled": false,
+      "key": "",
+      "action": "STOP",
+      "health": 30,
+      "on_damage": false,
+      "on_totem": false,
+      "player_radius": 0,
+      "ignored_players": []
+    },
+    "offhand": {
+      "enabled": false,
+      "key": "",
+      "totem_health": 100,
+      "food_hunger": 0,
+      "fireworks_elytra": false,
+      "torch_with_pickaxe": false,
+      "mending": false,
+      "shield": false
+    },
+    "auto_eat": {
+      "enabled": false,
+      "key": "",
+      "hunger": 14,
+      "from_inventory": true,
+      "avoid_harmful": true,
+      "keep_valuable": true
+    },
+    "auto_potion": {
+      "enabled": false,
+      "key": "",
+      "health": 40,
+      "fire": true,
+      "splash": true
+    },
+    "auto_respawn": {
+      "enabled": false,
+      "key": "",
+      "respawn": true,
+      "coordinates": true
+    },
+    "auto_farm": {
+      "enabled": false,
+      "key": "",
+      "range": 3,
+      "replant": true,
+      "tall_crops": true,
+      "bone_meal": false,
+      "line_of_sight": true,
+      "only_in_view": false,
+      "delay": 2
+    },
+    "auto_fish": {
+      "enabled": false,
+      "key": "",
+      "reaction": 6,
+      "jitter": 4,
+      "auto_cast": true,
+      "recast_delay": 20,
+      "timeout": 60,
+      "protect_rod": 5,
+      "open_water": true,
+      "catch_limit": 0
+    },
+    "hotbar_refill": {
+      "enabled": false,
+      "key": "",
+      "refill_stacks": true,
+      "refill_at": 0,
+      "replace_tools": true,
+      "tool_durability": 10
+    },
+    "anti_afk": {
+      "enabled": false,
+      "key": "",
+      "min_interval": 30,
+      "max_interval": 60,
+      "jump": true,
+      "sneak": true,
+      "swing": true,
+      "rotate": false,
+      "step": false,
+      "switch_slot": true
+    },
+    "auto_walk": {
+      "enabled": false,
+      "key": "",
+      "sprint": false,
+      "jump_obstacles": true
+    },
+    "inventory_cleaner": {
+      "enabled": false,
+      "key": "",
+      "items": [
+        "minecraft:rotten_flesh",
+        "minecraft:poisonous_potato"
+      ],
+      "keep_hotbar": true,
+      "delay": 10
+    },
+    "mining": {
+      "enabled": true,
+      "key": "",
+      "filter_mode": "OFF",
+      "blocks": [],
+      "protect_stems": true,
+      "stop_when_full": false,
+      "protect_tool": 10
+    },
+    "auto_tool": {
+      "enabled": false,
+      "key": "",
+      "switch_back": true,
+      "protect_tool": 10
+    },
+    "notifications": {
+      "enabled": true,
+      "key": "",
+      "where": "HOTBAR",
+      "sound": true,
+      "flash_window": false,
+      "stopped": true,
+      "inventory_full": true,
+      "tool_durability": 10,
+      "ran_out": true,
+      "no_food": true,
+      "totem": true,
+      "fish_caught": false,
+      "session_summary": true,
+      "player_radius": 0,
+      "webhook": "",
+      "webhook_stopped": true,
+      "webhook_disconnect": true,
+      "webhook_death": true,
+      "webhook_totem": true,
+      "webhook_player": true,
+      "webhook_inventory": false,
+      "webhook_goal": true,
+      "webhook_summary": true
+    },
+    "auto_reconnect": {
+      "enabled": false,
+      "key": "",
+      "delay": 10,
+      "attempts": 5,
+      "resume": true,
+      "after_kick": false
+    },
+    "goals": {
+      "enabled": false,
+      "key": "",
+      "goal": "KILLS",
+      "target": 100,
+      "stop": false
+    },
+    "hud": {
+      "enabled": true,
+      "key": "",
+      "corner": "TOP_LEFT",
+      "pos_x": 0,
+      "pos_y": 170,
+      "scale": 52,
+      "show_inactive": true,
+      "show_profile": true,
+      "show_stats": true,
+      "show_rates": false,
+      "show_server": false,
+      "show_modules": true
+    },
+    "highlight": {
+      "enabled": true,
+      "key": "",
+      "style": "OUTLINE",
+      "color": "RED",
+      "only_when_active": true
+    },
+    "interface": {
+      "accent": "BLUE",
+      "background_blur": false,
+      "toggle_sound": true,
+      "toggle_message": true,
+      "welcome_shown": true
+    }
+  },
+  "profiles": {}
+}

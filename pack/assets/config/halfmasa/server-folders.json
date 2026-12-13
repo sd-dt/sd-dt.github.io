@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "folders": [],
+  "serverAssignments": [
+    {
+      "entryId": "190c2427-1f1d-44fa-8187-613c0d78d17d",
+      "order": 0,
+      "lastName": "Minecraft服务器",
+      "lastAddress": "mc.zenoxs.cn",
+      "lastIndex": 0,
+      "favorite": false
+    },
+    {
+      "entryId": "2eb5d007-b051-4138-9ffa-3d3748233b9f",
+      "order": 1,
+      "lastName": "Azusa_march3_dt-26.3",
+      "lastAddress": "sd-dt.github.io:443",
+      "lastIndex": 1,
+      "favorite": false
+    }
+  ],
+  "lastActiveIds": [
+    "190c2427-1f1d-44fa-8187-613c0d78d17d",
+    "2eb5d007-b051-4138-9ffa-3d3748233b9f"
+  ]
+}

@@ -1,0 +1,5 @@
+# satella 服务器快捷潜影盒兼容配置
+# 每行填写一个需要忽略的物品组件 ID
+minecraft:custom_data
+#
+# enabled=false

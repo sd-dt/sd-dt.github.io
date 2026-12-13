@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "cycleTimeMs": 8000,
+  "randomOrder": true,
+  "randomStart": true,
+  "title": "小贴士",
+  "titleColor": "#E8C547",
+  "textColor": "#FFFFFF",
+  "yOffset": 0,
+  "tips": [
+    "26.3 客户端进服配方不同步，输入 /jei 或 /rei 刷新即可",
+    "提示「会话过期 / 正版验证失败」：大退游戏并重登微软账号刷新令牌，或者装 Auth Me 模组快速刷新令牌",
+    "如果多人同时连不上，多半是微软验证服务波动，等几分钟再重连",
+    "打开主菜单：按 Shift + F，或者输入 /m",
+    "/sethome 默认每人只能设 1 个家，回家用 /home；/homes 打开家管理界面",
+    "删家要写全 /delhome ＜家名＞ confirm，少写 confirm 不会删",
+    "常互传的好友可以在 [主菜单] → [隐私与传送] 里设成 [仅好友自动接受]",
+    "聊天栏发 [i] 展示主手物品、[inv] 分享背包、[pos] 分享坐标、[ec] 分享末影箱",
+    "想亲吻，对准玩家下蹲 + 右键即可",
+    "加好友：/friends request ＜玩家＞，可管理好友自动传送与 Xaero 位置共享",
+    "/voice claim 领语音三档奖励：连接语音得 5 TSLC、说话 5 分钟得 10 TSLC、累计 1 小时得限定头饰"
+  ]
+}

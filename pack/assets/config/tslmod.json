@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "chatTabsEnabled": true,
+  "showUnreadBadge": true,
+  "showClosedHudAlert": true,
+  "showTimestamps": false,
+  "ctrlClickCopy": true
+}

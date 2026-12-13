@@ -1,0 +1,134 @@
+{
+  "General": {
+    "hudMaxColumns": 6,
+    "hudMaxRows": 8,
+    "shulkerOpenBackend": "auto",
+    "hudTogglePositionEdit": false,
+    "hudTogglePositionX": -1,
+    "hudTogglePositionY": -1,
+    "clearSlotListMode": "blacklist",
+    "clearSlotWhitelist": [],
+    "clearSlotBlacklist": [],
+    "organizeBlacklist": [
+      "minecraft:firework_rocket"
+    ],
+    "autoRestockThreshold": 6,
+    "autoRestockAmount": 64,
+    "autoRestockScanInterval": 4,
+    "diagnosticLogging": false
+  },
+  "FeatureToggles": {
+    "hudEnabled": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "showHudToggleButton": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "hideRecipeBookButton": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaRestock": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "hideQuickShulkerScreen": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "pinyinSearch": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "returnHistory": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoRestock": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "singleItemAutoRestock": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "offhandAutoRestock": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "inventoryDragStore": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    }
+  },
+  "FeatureHotkeys": {
+    "hudEnabled": {
+      "keys": ""
+    },
+    "showHudToggleButton": {
+      "keys": ""
+    },
+    "hideRecipeBookButton": {
+      "keys": ""
+    },
+    "litematicaRestock": {
+      "keys": ""
+    },
+    "hideQuickShulkerScreen": {
+      "keys": ""
+    },
+    "pinyinSearch": {
+      "keys": ""
+    },
+    "returnHistory": {
+      "keys": ""
+    },
+    "autoRestock": {
+      "keys": ""
+    },
+    "singleItemAutoRestock": {
+      "keys": ""
+    },
+    "offhandAutoRestock": {
+      "keys": ""
+    },
+    "inventoryDragStore": {
+      "keys": ""
+    }
+  },
+  "Hotkeys": {
+    "openConfigGui": {
+      "keys": "B,C"
+    },
+    "inventoryDragStoreModifier": {
+      "keys": "SPACE"
+    },
+    "takeToOffhand": {
+      "keys": ""
+    }
+  }
+}

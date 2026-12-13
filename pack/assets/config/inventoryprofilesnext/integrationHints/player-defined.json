@@ -1,0 +1,37 @@
+{
+    "net.minecraft.class_490": {
+        "buttonHints": {
+            "SORT": {
+                "horizontalOffset": -15,
+                "bottom": 12
+            },
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": -3
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": -3
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": -3
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.InventoryScreen": {
+        "buttonHints": {
+            "MOVE_TO_CONTAINER": {
+                "horizontalOffset": -3,
+                "bottom": -1
+            },
+            "SORT": {
+                "horizontalOffset": -16,
+                "bottom": 11
+            },
+            "SORT_COLUMNS": {
+                "horizontalOffset": -4
+            },
+            "SORT_ROWS": {
+                "horizontalOffset": -3
+            }
+        }
+    }
+}

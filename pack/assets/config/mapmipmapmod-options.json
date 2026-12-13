@@ -1,0 +1,10 @@
+{
+  "general_options": {
+    "mapmipmap_levels": -1,
+    "atlas_size": 0,
+    "depth_bias": 1,
+    "invisible_frames": "DEFAULT",
+    "map_updates": "ONLY_UNLOCKED"
+  },
+  "read_only": false
+}

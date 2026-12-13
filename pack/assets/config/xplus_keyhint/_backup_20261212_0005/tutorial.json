@@ -1,0 +1,219 @@
+{
+	"developerId": "",
+	"defaultLanguage": "en_us",
+	"pages": [
+		{
+			"nameKey": "page.basics",
+			"hints": [
+				{
+					"binding": "key.forward",
+					"descriptionKey": "move.forward"
+				},
+				{
+					"binding": "key.left",
+					"descriptionKey": "move.left"
+				},
+				{
+					"binding": "key.back",
+					"descriptionKey": "move.back"
+				},
+				{
+					"binding": "key.right",
+					"descriptionKey": "move.right"
+				},
+				{
+					"binding": "key.jump",
+					"descriptionKey": "jump",
+					"preview": "xplus_keyhints:media/jump.gif"
+				},
+				{
+					"binding": "key.sprint",
+					"descriptionKey": "sprint",
+					"preview": "xplus_keyhints:media/sprint.gif"
+				},
+				{
+					"binding": "key.sneak",
+					"descriptionKey": "sneak"
+				},
+				{
+					"binding": "key.inventory",
+					"descriptionKey": "inventory",
+					"preview": "xplus_keyhints:media/inventory.png"
+				}
+			]
+		},
+		{
+			"nameKey": "page.interface",
+			"hints": [
+				{
+					"binding": "key.swapOffhand",
+					"descriptionKey": "offhand"
+				},
+				{
+					"binding": "key.pickItem",
+					"descriptionKey": "pick"
+				},
+				{
+					"binding": "key.togglePerspective",
+					"descriptionKey": "perspective"
+				},
+				{
+					"binding": "key.chat",
+					"descriptionKey": "chat",
+					"preview": "xplus_keyhints:media/chat.gif"
+				},
+				{
+					"keys": [
+						"ESC"
+					],
+					"nameKey": "pause.name",
+					"descriptionKey": "pause"
+				},
+				{
+					"keys": [
+						"F3",
+						"H"
+					],
+					"nameKey": "tooltips.name",
+					"descriptionKey": "tooltips"
+				}
+			]
+		},
+		{
+			"nameKey": "page.map",
+			"hints": [
+				{
+					"binding": "gui.xaero_open_map",
+					"descriptionKey": "map.open"
+				},
+				{
+					"binding": "gui.xaero_enlarge_map",
+					"descriptionKey": "map.zoom"
+				},
+				{
+					"binding": "gui.xaero_waypoints_key",
+					"descriptionKey": "map.list"
+				},
+				{
+					"binding": "gui.xaero_new_waypoint",
+					"descriptionKey": "map.new"
+				},
+				{
+					"binding": "gui.xaero_instant_waypoint",
+					"descriptionKey": "map.instant"
+				},
+				{
+					"binding": "gui.xaero_minimap_settings",
+					"descriptionKey": "map.minimap"
+				},
+				{
+					"binding": "gui.xaero_open_settings",
+					"descriptionKey": "map.settings"
+				},
+				{
+					"binding": "gui.xaero_quick_confirm",
+					"descriptionKey": "map.confirm"
+				}
+			]
+		},
+		{
+			"nameKey": "page.items",
+			"hints": [
+				{
+					"binding": "key.jade.show_overlay",
+					"descriptionKey": "jade.toggle"
+				},
+				{
+					"binding": "key.jade.show_details",
+					"descriptionKey": "jade.details"
+				},
+				{
+					"binding": "key.jade.show_recipes",
+					"descriptionKey": "jade.recipes"
+				},
+				{
+					"binding": "key.jade.show_uses",
+					"descriptionKey": "jade.uses"
+				},
+				{
+					"binding": "key.double_hotbar.swap",
+					"descriptionKey": "hotbar.swap"
+				},
+				{
+					"binding": "key.chesttracker.open_gui",
+					"descriptionKey": "chest.search"
+				},
+				{
+					"binding": "key.punchy.inspect",
+					"descriptionKey": "inspect"
+				}
+			]
+		},
+		{
+			"nameKey": "page.camera",
+			"hints": [
+				{
+					"binding": "zoomify.key.zoom",
+					"descriptionKey": "cam.zoom"
+				},
+				{
+					"binding": "iris.keybind.toggleShaders",
+					"descriptionKey": "cam.shader"
+				},
+				{
+					"binding": "iris.keybind.shaderPackSelection",
+					"descriptionKey": "cam.shaderpack"
+				},
+				{
+					"binding": "key.shouldersurfing.free_look",
+					"descriptionKey": "cam.freelook"
+				},
+				{
+					"binding": "key.tobyscamera.grid",
+					"descriptionKey": "cam.grid"
+				},
+				{
+					"binding": "key.tobyscamera.zoom_in",
+					"descriptionKey": "cam.zoomin"
+				},
+				{
+					"binding": "key.fullscreen",
+					"descriptionKey": "cam.fullscreen"
+				}
+			]
+		},
+		{
+			"nameKey": "page.misc",
+			"hints": [
+				{
+					"binding": "key.playerlist",
+					"descriptionKey": "misc.playerlist"
+				},
+				{
+					"binding": "key.voice_chat",
+					"descriptionKey": "misc.voice"
+				},
+				{
+					"binding": "key.drop",
+					"descriptionKey": "misc.drop"
+				},
+				{
+					"binding": "key.command",
+					"descriptionKey": "misc.command"
+				},
+				{
+					"binding": "key.toggleGui",
+					"descriptionKey": "misc.hidegui"
+				},
+				{
+					"binding": "key.screenshot",
+					"descriptionKey": "misc.screenshot"
+				},
+				{
+					"binding": "key.debug.overlay",
+					"descriptionKey": "misc.debug"
+				}
+			]
+		}
+	]
+}

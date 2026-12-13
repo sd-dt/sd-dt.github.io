@@ -1,0 +1,166 @@
+{
+  "selections": {
+    "mode": "SIMPLE"
+  },
+  "placements": {
+    "placements": [
+      {
+        "schematic": "E:\\Axolotl\\profiles\\Azusa-v2.1.2-1.21.11-via\\schematics\\丐版刷石机.litematic",
+        "name": "Unnamed",
+        "origin": [
+          -3156,
+          68,
+          1238
+        ],
+        "rotation": "NONE",
+        "mirror": "NONE",
+        "ignore_entities": false,
+        "enabled": false,
+        "enable_render": true,
+        "render_enclosing_box": false,
+        "locked": true,
+        "locked_coords": 0,
+        "bb_color": 16738304,
+        "verifier_type": "all",
+        "hash_code": "6be6e9e4-d069-45c6-94a2-b3c1c0209057",
+        "placements": [
+          {
+            "name": "Unnamed",
+            "placement": {
+              "pos": [
+                13,
+                0,
+                0
+              ],
+              "name": "Unnamed",
+              "rotation": "NONE",
+              "mirror": "NONE",
+              "locked_coords": 0,
+              "enabled": true,
+              "rendering_enabled": true,
+              "ignore_entities": false
+            }
+          }
+        ]
+      },
+      {
+        "schematic": "E:\\Axolotl\\profiles\\Azusa-v2.1.2-1.21.11-via\\schematics\\64极丐一车两用熔炉组 平滑石版.litematic",
+        "name": "Unnamed",
+        "origin": [
+          -3141,
+          70,
+          1216
+        ],
+        "rotation": "NONE",
+        "mirror": "NONE",
+        "ignore_entities": false,
+        "enabled": false,
+        "enable_render": true,
+        "render_enclosing_box": false,
+        "locked": true,
+        "locked_coords": 0,
+        "bb_color": 16757504,
+        "verifier_type": "all",
+        "hash_code": "cbc94764-c60b-4bf7-a7dc-c1d321f2d19d",
+        "placements": [
+          {
+            "name": "Unnamed",
+            "placement": {
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "name": "Unnamed",
+              "rotation": "NONE",
+              "mirror": "NONE",
+              "locked_coords": 0,
+              "enabled": true,
+              "rendering_enabled": true,
+              "ignore_entities": false
+            }
+          }
+        ]
+      },
+      {
+        "schematic": "E:\\Axolotl\\profiles\\Azusa-v2.1.2-1.21.11-via\\schematics\\竖版320熔炉组v3全白名单v1.3.litematic",
+        "name": "竖版320熔炉组v3全白名单18",
+        "origin": [
+          -3156,
+          81,
+          1250
+        ],
+        "rotation": "NONE",
+        "mirror": "NONE",
+        "ignore_entities": false,
+        "enabled": true,
+        "enable_render": true,
+        "render_enclosing_box": false,
+        "locked": false,
+        "locked_coords": 0,
+        "bb_color": 10927575,
+        "verifier_type": "all",
+        "hash_code": "57c258e4-3204-474b-a7e1-306d377f52c2",
+        "placements": [
+          {
+            "name": "竖版320熔炉组v3全白名单18",
+            "placement": {
+              "pos": [
+                0,
+                0,
+                0
+              ],
+              "name": "竖版320熔炉组v3全白名单18",
+              "rotation": "NONE",
+              "mirror": "NONE",
+              "locked_coords": 0,
+              "enabled": true,
+              "rendering_enabled": true,
+              "ignore_entities": false
+            }
+          }
+        ]
+      }
+    ],
+    "selected": 2,
+    "origin_selected": true
+  },
+  "schematic_projects_manager": {},
+  "operation_mode": "SCHEMATIC_PLACEMENT",
+  "render_range": {
+    "mode": "all",
+    "axis": "y",
+    "layer_single": 0,
+    "layer_above": 0,
+    "layer_below": 89,
+    "layer_range_min": 0,
+    "layer_range_max": 0,
+    "hotkey_range_min": false,
+    "hotkey_range_max": false
+  },
+  "area_simple": {
+    "name": "Unnamed",
+    "current": "Unnamed",
+    "boxes": [
+      {
+        "pos1": [
+          -3141,
+          61,
+          1269
+        ],
+        "pos2": [
+          -3141,
+          61,
+          1269
+        ],
+        "name": "Unnamed"
+      }
+    ]
+  },
+  "tool_mode_data": {
+    "delete": {
+      "use_placement": false
+    }
+  },
+  "block_entities": {}
+}

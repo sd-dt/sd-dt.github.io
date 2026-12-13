@@ -1,0 +1,12 @@
+{
+  "serverUrl": "https://yuisync.zenoxs.cn",
+  "volume": 80,
+  "duckOnUnfocus": true,
+  "duckRatio": 0.3,
+  "cacheLimitMb": 500,
+  "theme": "DARK",
+  "hudEnabled": true,
+  "hudAnchor": "TOP_RIGHT",
+  "hudScale": 1.0,
+  "hudOpacity": 0.85
+}

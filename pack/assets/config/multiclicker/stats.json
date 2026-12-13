@@ -1,0 +1,431 @@
+{
+  "format": 1,
+  "total": {
+    "active_time": 173939,
+    "sessions": 44,
+    "clicks": 143,
+    "attacks": 137,
+    "kills": 136,
+    "damage": 7946,
+    "damage_measured": 210,
+    "damage_hits": 210,
+    "combat_time": 86000,
+    "deaths": 2,
+    "xp": 1201,
+    "mobs": {
+      "minecraft:enderman": 93,
+      "minecraft:zombie": 17,
+      "minecraft:blaze": 9,
+      "minecraft:skeleton": 3,
+      "minecraft:creeper": 2,
+      "minecraft:sheep": 2,
+      "minecraft:spider": 2,
+      "minecraft:trader_llama": 2,
+      "minecraft:breeze": 1,
+      "minecraft:cow": 1,
+      "minecraft:drowned": 1,
+      "minecraft:wandering_trader": 1,
+      "minecraft:zombie_villager": 1,
+      "minecraft:zombified_piglin": 1
+    }
+  },
+  "servers": {
+    "mc.zenoxs.cn": {
+      "active_time": 59353,
+      "sessions": 17,
+      "clicks": 37,
+      "attacks": 31,
+      "kills": 76,
+      "damage": 2364,
+      "damage_measured": 81,
+      "damage_hits": 81,
+      "combat_time": 20000,
+      "xp": 230,
+      "mobs": {
+        "minecraft:enderman": 59,
+        "minecraft:blaze": 9,
+        "minecraft:zombie": 3,
+        "minecraft:creeper": 2,
+        "minecraft:skeleton": 2,
+        "minecraft:spider": 1
+      }
+    },
+    "172.19.163.2:59577": {
+      "active_time": 20034,
+      "sessions": 1,
+      "clicks": 17,
+      "attacks": 17,
+      "kills": 5,
+      "damage": 999,
+      "damage_measured": 19,
+      "damage_hits": 19,
+      "combat_time": 12000,
+      "xp": 27,
+      "mobs": {
+        "minecraft:zombie": 4,
+        "minecraft:skeleton": 1
+      }
+    },
+    "172.19.163.2:64127": {
+      "active_time": 65426,
+      "sessions": 18,
+      "clicks": 63,
+      "attacks": 63,
+      "kills": 19,
+      "damage": 3772,
+      "damage_measured": 70,
+      "damage_hits": 70,
+      "combat_time": 43000,
+      "deaths": 2,
+      "xp": 771,
+      "mobs": {
+        "minecraft:zombie": 9,
+        "minecraft:sheep": 2,
+        "minecraft:trader_llama": 2,
+        "minecraft:cow": 1,
+        "minecraft:drowned": 1,
+        "minecraft:spider": 1,
+        "minecraft:wandering_trader": 1,
+        "minecraft:zombie_villager": 1,
+        "minecraft:zombified_piglin": 1
+      }
+    },
+    "singleplayer": {
+      "active_time": 1199,
+      "sessions": 2
+    },
+    "zenoxs.cn": {
+      "active_time": 27927,
+      "sessions": 6,
+      "clicks": 26,
+      "attacks": 26,
+      "kills": 36,
+      "damage": 811,
+      "damage_measured": 40,
+      "damage_hits": 40,
+      "combat_time": 11000,
+      "xp": 173,
+      "mobs": {
+        "minecraft:enderman": 34,
+        "minecraft:breeze": 1,
+        "minecraft:zombie": 1
+      }
+    }
+  },
+  "history": [
+    {
+      "start": 1796870968507,
+      "server": "zenoxs.cn",
+      "stats": {
+        "active_time": 842,
+        "sessions": 1
+      }
+    },
+    {
+      "start": 1796870722958,
+      "server": "zenoxs.cn",
+      "stats": {
+        "active_time": 8145,
+        "sessions": 1,
+        "clicks": 10,
+        "attacks": 10,
+        "kills": 34,
+        "damage": 340,
+        "damage_measured": 34,
+        "damage_hits": 34,
+        "combat_time": 7000,
+        "xp": 165,
+        "mobs": {
+          "minecraft:enderman": 34
+        }
+      }
+    },
+    {
+      "start": 1796868922916,
+      "server": "zenoxs.cn",
+      "stats": {
+        "active_time": 11995,
+        "sessions": 1,
+        "clicks": 11,
+        "attacks": 11,
+        "kills": 1,
+        "damage": 274,
+        "damage_measured": 3,
+        "damage_hits": 3,
+        "combat_time": 2000,
+        "xp": 3,
+        "mobs": {
+          "minecraft:breeze": 1
+        }
+      }
+    },
+    {
+      "start": 1796868915505,
+      "server": "zenoxs.cn",
+      "stats": {
+        "active_time": 2797,
+        "sessions": 1,
+        "clicks": 2,
+        "attacks": 2,
+        "damage": 120,
+        "damage_measured": 2,
+        "damage_hits": 2,
+        "combat_time": 1000
+      }
+    },
+    {
+      "start": 1796833734372,
+      "server": "zenoxs.cn",
+      "stats": {
+        "active_time": 1498,
+        "sessions": 1
+      }
+    },
+    {
+      "start": 1796827636951,
+      "server": "zenoxs.cn",
+      "stats": {
+        "active_time": 2650,
+        "sessions": 1,
+        "clicks": 3,
+        "attacks": 3,
+        "kills": 1,
+        "damage": 77,
+        "damage_measured": 1,
+        "damage_hits": 1,
+        "combat_time": 1000,
+        "xp": 5,
+        "mobs": {
+          "minecraft:zombie": 1
+        }
+      }
+    },
+    {
+      "start": 1796818771983,
+      "server": "singleplayer",
+      "stats": {
+        "active_time": 549,
+        "sessions": 1
+      }
+    },
+    {
+      "start": 1796818770682,
+      "server": "singleplayer",
+      "stats": {
+        "active_time": 650,
+        "sessions": 1
+      }
+    },
+    {
+      "start": 1796789520422,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 1552,
+        "sessions": 1,
+        "clicks": 2,
+        "attacks": 2,
+        "kills": 1,
+        "damage": 110,
+        "damage_measured": 1,
+        "damage_hits": 1,
+        "combat_time": 1000,
+        "mobs": {
+          "minecraft:creeper": 1
+        }
+      }
+    },
+    {
+      "start": 1796789516890,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 1652,
+        "sessions": 1,
+        "clicks": 1,
+        "attacks": 1,
+        "kills": 1,
+        "damage": 110,
+        "damage_measured": 1,
+        "damage_hits": 1,
+        "combat_time": 1000,
+        "mobs": {
+          "minecraft:creeper": 1
+        }
+      }
+    },
+    {
+      "start": 1796789467727,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 954,
+        "sessions": 1,
+        "clicks": 1,
+        "attacks": 1,
+        "kills": 1,
+        "damage": 52,
+        "damage_measured": 1,
+        "damage_hits": 1,
+        "mobs": {
+          "minecraft:zombie": 1
+        }
+      }
+    },
+    {
+      "start": 1796789412683,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 4499,
+        "sessions": 1,
+        "clicks": 4,
+        "attacks": 4,
+        "kills": 2,
+        "damage": 260,
+        "damage_measured": 3,
+        "damage_hits": 3,
+        "combat_time": 3000,
+        "mobs": {
+          "minecraft:spider": 1,
+          "minecraft:zombie": 1
+        }
+      }
+    },
+    {
+      "start": 1796734108776,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 4247,
+        "sessions": 1,
+        "clicks": 3,
+        "attacks": 3,
+        "kills": 2,
+        "damage": 261,
+        "damage_measured": 3,
+        "damage_hits": 3,
+        "combat_time": 3000,
+        "xp": 1,
+        "mobs": {
+          "minecraft:skeleton": 2
+        }
+      }
+    },
+    {
+      "start": 1796734040775,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 1351,
+        "sessions": 1,
+        "clicks": 2,
+        "attacks": 2,
+        "kills": 1,
+        "mobs": {
+          "minecraft:zombie": 1
+        }
+      }
+    },
+    {
+      "start": 1796733057670,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 811,
+        "sessions": 1,
+        "damage": 24,
+        "damage_measured": 1,
+        "damage_hits": 1
+      }
+    },
+    {
+      "start": 1796733044241,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 1937,
+        "sessions": 1,
+        "clicks": 1,
+        "attacks": 1,
+        "kills": 1,
+        "damage": 70,
+        "damage_measured": 1,
+        "damage_hits": 1,
+        "combat_time": 1000,
+        "mobs": {
+          "minecraft:blaze": 1
+        }
+      }
+    },
+    {
+      "start": 1796732954584,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 27207,
+        "sessions": 1,
+        "clicks": 12,
+        "attacks": 12,
+        "kills": 8,
+        "damage": 887,
+        "damage_measured": 11,
+        "damage_hits": 11,
+        "combat_time": 9000,
+        "xp": 60,
+        "mobs": {
+          "minecraft:blaze": 8
+        }
+      }
+    },
+    {
+      "start": 1796732198742,
+      "server": "mc.zenoxs.cn",
+      "stats": {
+        "active_time": 4542,
+        "sessions": 1,
+        "clicks": 5,
+        "attacks": 5,
+        "kills": 59,
+        "damage": 590,
+        "damage_measured": 59,
+        "damage_hits": 59,
+        "combat_time": 2000,
+        "xp": 169,
+        "mobs": {
+          "minecraft:enderman": 59
+        }
+      }
+    },
+    {
+      "start": 1796725129525,
+      "server": "172.19.163.2:64127",
+      "stats": {
+        "active_time": 2199,
+        "sessions": 1,
+        "clicks": 2,
+        "attacks": 2,
+        "kills": 1,
+        "damage": 110,
+        "damage_measured": 2,
+        "damage_hits": 2,
+        "combat_time": 2000,
+        "xp": 3,
+        "mobs": {
+          "minecraft:trader_llama": 1
+        }
+      }
+    },
+    {
+      "start": 1796725116471,
+      "server": "172.19.163.2:64127",
+      "stats": {
+        "active_time": 9957,
+        "sessions": 1,
+        "clicks": 9,
+        "attacks": 9,
+        "kills": 2,
+        "damage": 590,
+        "damage_measured": 9,
+        "damage_hits": 9,
+        "combat_time": 7000,
+        "xp": 3,
+        "mobs": {
+          "minecraft:trader_llama": 1,
+          "minecraft:wandering_trader": 1
+        }
+      }
+    }
+  ]
+}

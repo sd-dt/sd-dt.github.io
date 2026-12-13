@@ -1,0 +1,20 @@
+{
+  "options": {
+    "delays": [
+      3.0,
+      10.0,
+      30.0,
+      60.0
+    ],
+    "initial": false,
+    "infinite": false,
+    "conditionType": false,
+    "conditionKeys": [
+      "multiplayer.disconnect.banned"
+    ],
+    "conditionPatterns": [],
+    "autoMessages": [],
+    "commandSigning": false,
+    "regexIds": false
+  }
+}

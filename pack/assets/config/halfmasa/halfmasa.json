@@ -1,0 +1,1716 @@
+{
+  "ConfigVersion": 59,
+  "Generic": {
+    "chineseModLanguageFallback": true,
+    "betterRegistryPicker": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "registryPickerExpanded": false,
+    "registryPickerEntityModels": true,
+    "openWaypointTools": {
+      "keys": "X,H"
+    }
+  },
+  "Waypoint": {
+    "enableWorldBinding": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "waypointSharingExpanded": false
+  },
+  "Creative": {
+    "creativeScrollSpeed": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "creativeScrollSpeedExpanded": false,
+    "creativeScrollSpeedRequireModifier": true,
+    "creativeScrollSpeedModifier": {
+      "keys": "LEFT_CONTROL"
+    },
+    "creativeScrollSpeedMin": 0.1,
+    "creativeScrollSpeedMax": 4.0,
+    "creativeScrollSpeedStep": 0.1,
+    "creativeScrollSpeedMessage": true,
+    "creativeScrollSpeedReset": {
+      "keys": ""
+    },
+    "creativeSurvivalReach": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "enableGiveFullInventory": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "giveFullInventory": {
+      "keys": ""
+    },
+    "bundleFill": 1,
+    "fillSafety": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "giveFullInventoryExpanded": false,
+    "trialCreativeTab": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemSearchHistory": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemSearchHistoryRows": 3,
+    "itemSearchHistoryDuringSearch": false,
+    "itemSearchHistoryExpanded": false
+  },
+  "Ported": {
+    "betterWorldSaves": false,
+    "customSavesPaths": [],
+    "worldSaveFolders": true,
+    "worldSaveShowPaths": true,
+    "worldSaveFavorites": false,
+    "worldSaveDrag": true,
+    "worldSaveCreateChoosePath": true,
+    "worldSaveCreateWithoutJoin": false,
+    "keepWorldSelectionOnEmpty": false,
+    "screenshotToClipboard": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "skipResourcePackCompatibilityCheck": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "elytraTimeTooltip": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "reportElytraTime": {
+      "keys": ""
+    },
+    "nightVisionFade": true,
+    "nightVisionFadeSeconds": 5,
+    "nightVisionFadeExpanded": false,
+    "boatView360": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "boatItemView": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTrading": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingExpanded": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingFakePlayerNames": "",
+    "voidTradingAutoDetectFakePlayers": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingRecoveryMode": "rejoin",
+    "voidTradingAutoTrade": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingAutoOpen": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingAutoOpenCancel": {
+      "keys": ""
+    },
+    "voidTradingTradeIndices": "1",
+    "voidTradingTradeSpecifiedItems": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingTradeItems": [],
+    "voidTradingAutoClose": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingDropTradeItems": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingAutoUncraftEmeraldBlocks": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "voidTradingQuickShulker": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "inventoryMove": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "fastWorldLoadingScreen": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "fastResourcePackLoadingScreen": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "betterSavedHotbars": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "cooldownAutoAttack": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "draggableLists": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "draggableResourcePackMode": "disabled",
+    "draggableServerMode": "disabled",
+    "draggableHideResourcePackArrows": true,
+    "draggableHideServerArrows": true,
+    "draggableListsExpanded": false,
+    "fastScrolling": false,
+    "fastScrollingExpanded": false,
+    "fastScrollingPrimaryEnabled": true,
+    "fastScrollingPrimaryHotkey": {
+      "keys": "LEFT_CONTROL"
+    },
+    "fastScrollingPrimaryMultiplier": 2,
+    "fastScrollingSecondaryEnabled": true,
+    "fastScrollingSecondaryHotkey": {
+      "keys": "LEFT_CONTROL,LEFT_SHIFT"
+    },
+    "fastScrollingSecondaryMultiplier": 6,
+    "centerPlantModels": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlantModelsExpanded": false,
+    "centerPlant_dandelion": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_poppy": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_blue_orchid": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_allium": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_azure_bluet": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_red_tulip": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_orange_tulip": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_white_tulip": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_pink_tulip": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_oxeye_daisy": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_cornflower": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_lily_of_the_valley": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_wither_rose": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_torchflower": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_pitcher_plant": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_sunflower": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_lilac": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_rose_bush": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_peony": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_short_grass": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_fern": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_tall_grass": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_large_fern": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_dead_bush": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_seagrass": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_tall_seagrass": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_brown_mushroom": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_red_mushroom": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_crimson_fungus": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_warped_fungus": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_crimson_roots": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_warped_roots": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_nether_sprouts": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_sweet_berry_bush": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_azalea": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_flowering_azalea": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_mangrove_propagule": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_bamboo_sapling": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_bamboo": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_hanging_roots": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_big_dripleaf": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_big_dripleaf_stem": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_small_dripleaf": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_spore_blossom": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_glow_lichen": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_vine": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_cave_vines": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_cave_vines_plant": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_weeping_vines": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_weeping_vines_plant": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_twisting_vines": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_twisting_vines_plant": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_kelp": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_kelp_plant": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "centerPlant_lily_pad": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bridgingAssist": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bridgingExpanded": false,
+    "bridgingMinimumDistance": 20,
+    "bridgingOnlyWhenCrouching": false,
+    "bridgingAxes": "both",
+    "bridgingCrouchingAxes": "same_as_default",
+    "bridgingPlacementDelay": 4,
+    "bridgingShowCrosshair": true,
+    "bridgingShowOutline": true,
+    "bridgingOutlineColor": "#66000000",
+    "bridgingSlabAssist": true,
+    "bridgingSkipTorches": true,
+    "bridgingReplaceNonSolid": true,
+    "bridgingPerspective": "auto",
+    "bridgingSnapStrength": 1.0,
+    "bridgingAdjacency": "corners",
+    "keybindPieMenu": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keybindWheelExpanded": false,
+    "keybindSelectionLayout": "wheel",
+    "keybindPieRepeatCooldown": 20,
+    "keybindPieSelectionCooldown": 10,
+    "keybindPieAttackWorkaround": true,
+    "keybindPieIgnoredKeys": "-3,-2,-1,65,68,83,87,340,341,342,344,345,346",
+    "keybindPieInvertIgnoredKeys": false,
+    "keybindPieCircleVertices": 60,
+    "keybindPieDarkenBackground": true,
+    "keybindPieExpansion": 1.15,
+    "keybindPieScale": 0.6,
+    "keybindPieCancelZone": 0.25,
+    "keybindPieMenuColor": "#00404040",
+    "keybindPieSelectedColor": "#00FFFFFF",
+    "keybindPieHighlightColor": "#00EED202",
+    "keybindPieAlternateLighten": 25,
+    "keybindPieAlpha": 144,
+    "keybindPieGradation": true,
+    "keybindPieAnimate": true,
+    "keymapSettingsGroup": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keymapSettingsExpanded": false,
+    "openKeymapBrowser": {
+      "keys": ""
+    },
+    "keymapBindingMode": "virtual",
+    "keymapKeyboardLayout": "104",
+    "keymapBackgroundTransparency": 31,
+    "configGroupingGroup": {
+      "keys": ""
+    },
+    "configGroupingExpanded": false,
+    "tweakerooCollapsibleConfig": false,
+    "customConfigGroups": false,
+    "openCustomConfigGroups": {
+      "keys": ""
+    },
+    "masaFavorites": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "masaFavoritesExpanded": false,
+    "openMasaFavorites": {
+      "keys": ""
+    },
+    "masaFavoritesShowStars": true,
+    "masaFavoritesPosition": "right",
+    "masaFavoritesStarSize": 20,
+    "masaFavoritesStarColor": "#FFFFD45E",
+    "masaFavoritesEmptyStarColor": "#FFCCCCCC",
+    "masaFavoritesPin": true,
+    "masaFavoritesGlobalSearch": true,
+    "masaFavoritesSourceJump": true,
+    "masaBetterSwitcher": true,
+    "masaBetterSwitcherExpanded": false,
+    "masaSwitcherFavorites": true,
+    "clickAndSend": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "cjkLatinSpacing": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "cjkLatinSpacingExpanded": false,
+    "cjkLatinSpacingTranslations": true,
+    "cjkLatinSpacingSigns": true,
+    "cjkLatinSpacingBooks": true,
+    "mapInSlot": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "mapInHotbar": true,
+    "mapInInventory": true,
+    "mapInSlotExpanded": false,
+    "serverIconCache": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "serverIconMatchMode": "name_and_ip",
+    "serverIconCacheLimit": 256,
+    "clearServerIconCache": {
+      "keys": ""
+    },
+    "toastKiller": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "serverPingerFix": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "contingameIme": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "contingameImeSettingsExpanded": false,
+    "condensedCreative": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keepScreenPosition": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "condensedCreativeExpanded": false,
+    "itemSearchHistory": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemSearchHistoryExpanded": false,
+    "imeDisableInCommandMode": false,
+    "imeAutoReplaceSlash": true,
+    "imeSlashCharacters": [
+      "、"
+    ],
+    "imeStatusIndicator": true,
+    "imeRenderStyle": "vanilla",
+    "imeHideVanillaPreedit": false,
+    "condensedCreativeGrouping": "default",
+    "condensedCreativeKeepExpanded": true,
+    "condensedCreativeEnchantedBooks": true,
+    "condensedCreativeTippedArrows": true,
+    "condensedCreativePotions": true,
+    "condensedCreativeRotatingPreview": false,
+    "condensedCreativeBackground": false,
+    "condensedCreativeBorder": true,
+    "condensedCreativeBorderColor": "#C03EABF7",
+    "condensedCreativeTooltip": true,
+    "itemSearchHistoryRows": 3,
+    "itemSearchHistoryDuringSearch": false,
+    "enableGiveFullInventory": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "giveFullInventory": {
+      "keys": ""
+    },
+    "bundleFill": 1,
+    "fillSafety": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "giveFullInventoryExpanded": false,
+    "keepConfigPositionExpanded": false,
+    "classicPauseMenu": false,
+    "keepConfigSearchPosition": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keepConfigSelectedTab": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keepCreativeScreenPosition": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "customSavesPathsExpanded": false,
+    "activeCustomSavesPath": "",
+    "customSavesButtonX": -1,
+    "customSavesButtonY": -1
+  },
+  "Client": {
+    "freeCrosshair": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "freeCrosshairExpanded": false,
+    "freeCrosshairHold": {
+      "keys": ""
+    },
+    "freeCrosshairDisableGui": true,
+    "freeCrosshairSensitivity": 1.0,
+    "freeCrosshairEdge": 0.15,
+    "freeCrosshairSpeed": 180,
+    "freeCrosshairExponent": 2.0,
+    "freeCrosshairInvertY": false,
+    "spectatorCrosshair": false,
+    "autoLoggerSubscription": false,
+    "autoLoggerSubscriptionExpanded": false,
+    "loggerClearBeforeSubscribe": false,
+    "loggerApplySingleplayer": true,
+    "loggerApplyMultiplayer": true,
+    "loggerJoinDelay": 40,
+    "loggerCommandInterval": 5,
+    "loggerSubscriptionList": [],
+    "loggerShowFeedback": true,
+    "loggerApplyHotkey": {
+      "keys": ""
+    },
+    "loggerClearNow": {
+      "keys": ""
+    },
+    "treasureMapCoordinates": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "treasureMapExpanded": false,
+    "treasureMapTooltip": true,
+    "treasureMapHud": true,
+    "treasureMapAvoidMinihud": true,
+    "treasureMapDistance": true,
+    "treasureMapDirection": false,
+    "treasureMapAccuracy": true,
+    "treasureMapExplorer": true,
+    "treasureMapCustomTypes": [],
+    "treasureMapHudX": 5,
+    "treasureMapHudY": 5,
+    "treasureMapHudScale": 1.0,
+    "treasureMapHudColor": 16777215,
+    "treasureMapCopy": {
+      "keys": ""
+    },
+    "allModeHud": false,
+    "allModeHudExpanded": false,
+    "creativeStatusBar": true,
+    "spectatorStatusBar": true,
+    "spectatorHotbar": false,
+    "gameModeIcon": true,
+    "adventureModeIcon": true,
+    "allModeExperienceBar": true,
+    "containerComparatorOutput": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "containerComparatorExpanded": false,
+    "containerComparatorIcon": true,
+    "containerComparatorTooltip": true,
+    "containerComparatorColor": false,
+    "guiOpacity": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "guiOpacityExpanded": false,
+    "guiOpacityPanel": 100,
+    "guiOpacityBackground": 75,
+    "guiOpacityNoBlur": false,
+    "betterAdvancements": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "betterAdvancementsExpanded": false,
+    "advancementsShowUncompleted": true,
+    "advancementsDetails": true,
+    "advancementsBigger": true,
+    "advancementsMargin": 16,
+    "betterMultiplayer": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "betterMultiplayerExpanded": false,
+    "multiplayerAddress": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerAddressPosition": "below_name",
+    "multiplayerCyclePosition": {
+      "keys": ""
+    },
+    "multiplayerAutoHide": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerDetectionMode": "hybrid",
+    "multiplayerCycleDetection": {
+      "keys": ""
+    },
+    "multiplayerHideUnknown": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerAutoRestore": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerManualPrivacy": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerLatency": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerGreenLimit": 100,
+    "multiplayerYellowLimit": 200,
+    "multiplayerFolders": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerCollapsedIcons": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "multiplayerFavorites": false,
+    "multiplayerObsUrl": "ws://127.0.0.1:4455",
+    "multiplayerObsPassword": "",
+    "multiplayerDetectionInterval": 1000,
+    "multiplayerPingTimeout": 10000,
+    "autoOpenChat": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoOpenChatExpanded": false,
+    "autoOpenChatRestorePointer": true,
+    "autoOpenChatStopMessages": [],
+    "disablePausedItemTrajectoryPrediction": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "tweakBlockPlacementPreview": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "blockPlacementPreviewExpanded": false,
+    "blockPlacementPreviewMode": "model",
+    "blockPlacementPreviewOpacity": 45,
+    "blockPlacementPreviewFilter": "all",
+    "blockPlacementPreviewNeighbours": true,
+    "blockPlacementPreviewInvalid": true,
+    "blockPlacementPreviewOffhand": true,
+    "blockPlacementPreviewTweakeroo": true,
+    "blockPlacementPreviewWhitelist": [],
+    "blockPlacementPreviewBlacklist": [],
+    "blockPlacementPreviewFluid": true,
+    "blockPlacementPreviewFluidExpanded": false,
+    "blockPlacementPreviewWater": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "blockPlacementPreviewWaterRadius": 16,
+    "blockPlacementPreviewWaterDepth": 32,
+    "blockPlacementPreviewWaterOpacity": 30,
+    "blockPlacementPreviewLava": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "blockPlacementPreviewLavaRadius": 16,
+    "blockPlacementPreviewLavaDepth": 32,
+    "blockPlacementPreviewLavaOpacity": 30,
+    "rangeFeeding": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "rangeFeedingExpanded": false,
+    "rangeFeedingSkipBabies": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "rangeFeedingHold": {
+      "keys": ""
+    },
+    "rangeFeedingOnce": {
+      "keys": ""
+    },
+    "rangeFeedingRange": 3,
+    "rangeFeedingInterval": 4,
+    "rangeFeedingListMode": "none",
+    "rangeFeedingBlacklist": [],
+    "rangeFeedingWhitelist": [],
+    "autoKelpClearing": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoKelpExpanded": false,
+    "autoKelpDisableOnGui": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoKelpRootOnly": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoKelpSelectionOnly": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoKelpCustomReachEnabled": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoKelpCustomReach": 4.5,
+    "autoKelpBlocksPerTick": 2,
+    "autoEat": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoEatExpanded": false,
+    "autoEatStartHunger": 14,
+    "autoEatTargetHunger": 20,
+    "autoEatSource": "hotbar",
+    "autoEatSourceHotkey": {
+      "keys": ""
+    },
+    "autoEatPriority": "smart",
+    "autoEatFilterMode": "whitelist",
+    "autoEatWhitelist": [
+      "minecraft:golden_carrot",
+      "minecraft:cooked_porkchop",
+      "minecraft:bread"
+    ],
+    "autoEatBlacklist": [
+      "minecraft:golden_apple",
+      "minecraft:enchanted_golden_apple"
+    ],
+    "autoEatRestoreSlot": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoEatSilent": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "autoEatPauseCombat": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "betterBossBar": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "betterBossBarExpanded": false,
+    "bossBarMerge": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bossBarMergeExpanded": false,
+    "bossBarMergeMatchMode": "name_style",
+    "bossBarMergeDifferentHealth": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bossBarMergeProgressMode": "average",
+    "bossBarMergeShowCount": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bossBarMergeMaxBars": 0,
+    "bossBarShowHealth": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bossBarCompact": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bossBarScale": 100,
+    "bossBarHoldOnly": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "bossBarHoldKey": {
+      "keys": ""
+    },
+    "invisibleBlocks": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "invisibleBlocksExpanded": false,
+    "invisibleShowBarrier": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "invisibleShowLight": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "invisibleShowStructureVoid": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "invisibleBypassTweakerooParticles": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "invisibleHoldOnly": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "invisibleHoldKey": {
+      "keys": ""
+    },
+    "removeCooldownAnimations": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "removeCooldownExpanded": false,
+    "removeAttackSwing": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "removeInteractSwing": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "removeItemCooldownOverlay": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "removeEquipAnimation": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemDespawnTimer": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemDespawnExpanded": false,
+    "itemDespawnDisplay": "always",
+    "itemDespawnDisplayHotkey": {
+      "keys": ""
+    },
+    "itemDespawnSource": "auto",
+    "itemDespawnFormat": "minutes",
+    "itemDespawnThroughWalls": true,
+    "itemDespawnMaxLabels": 64,
+    "itemDespawnSyncInterval": 20,
+    "itemDespawnDistance": 64,
+    "entityGlowHighlight": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "entityGlowExpanded": false,
+    "entityGlowModeHotkey": {
+      "keys": ""
+    },
+    "entityGlowMode": "all",
+    "entityGlowAllColor": "#FFFFFFFF",
+    "entityGlowRules": [],
+    "blockGlowHighlight": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "blockGlowExpanded": false,
+    "blockGlowDistance": 16,
+    "blockGlowRules": [],
+    "fastWorldLoadingScreen": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "fastResourcePackLoadingScreen": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keybindPieMenu": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keybindWheelExpanded": false,
+    "keybindSelectionLayout": "wheel",
+    "keybindPieRepeatCooldown": 20,
+    "keybindPieSelectionCooldown": 10,
+    "keybindPieAttackWorkaround": true,
+    "keybindPieIgnoredKeys": "-3,-2,-1,65,68,83,87,340,341,342,344,345,346",
+    "keybindPieInvertIgnoredKeys": false,
+    "keybindPieCircleVertices": 60,
+    "keybindPieDarkenBackground": true,
+    "keybindPieExpansion": 1.15,
+    "keybindPieScale": 0.6,
+    "keybindPieCancelZone": 0.25,
+    "keybindPieMenuColor": "#00404040",
+    "keybindPieSelectedColor": "#00FFFFFF",
+    "keybindPieHighlightColor": "#00EED202",
+    "keybindPieAlternateLighten": 25,
+    "keybindPieAlpha": 144,
+    "keybindPieGradation": true,
+    "keybindPieAnimate": true,
+    "keymapSettingsGroup": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "keymapSettingsExpanded": false,
+    "openKeymapBrowser": {
+      "keys": ""
+    },
+    "keymapBindingMode": "virtual",
+    "keymapKeyboardLayout": "104",
+    "keymapBackgroundTransparency": 31,
+    "configGroupingGroup": {
+      "keys": ""
+    },
+    "configGroupingExpanded": false,
+    "tweakerooCollapsibleConfig": false,
+    "customConfigGroups": false,
+    "openCustomConfigGroups": {
+      "keys": ""
+    },
+    "masaFavorites": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "masaFavoritesExpanded": false,
+    "openMasaFavorites": {
+      "keys": ""
+    },
+    "masaFavoritesShowStars": true,
+    "masaFavoritesPosition": "right",
+    "masaFavoritesStarSize": 20,
+    "masaFavoritesStarColor": "#FFFFD45E",
+    "masaFavoritesEmptyStarColor": "#FFCCCCCC",
+    "masaFavoritesPin": true,
+    "masaFavoritesGlobalSearch": true,
+    "masaFavoritesSourceJump": true,
+    "masaBetterSwitcher": true,
+    "masaBetterSwitcherExpanded": false,
+    "masaSwitcherFavorites": true,
+    "clickAndSend": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "mapInSlot": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "mapInHotbar": true,
+    "mapInInventory": true,
+    "mapInSlotExpanded": false,
+    "serverIconCache": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "serverIconMatchMode": "name_and_ip",
+    "serverIconCacheLimit": 256,
+    "clearServerIconCache": {
+      "keys": ""
+    },
+    "toastKiller": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "serverPingerFix": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "contingameIme": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "contingameImeSettingsExpanded": false,
+    "imeDisableInCommandMode": false,
+    "imeAutoReplaceSlash": true,
+    "imeSlashCharacters": [
+      "、"
+    ],
+    "imeStatusIndicator": true,
+    "imeRenderStyle": "vanilla",
+    "imeHideVanillaPreedit": false
+  },
+  "Extensions": {
+    "jadeLargeBarrel": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "minihudContainerPreviewOptimization": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "minihudPreviewIndependent": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapExtensions": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapExtensionsExpanded": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapAllDimensions": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapPublicWaypoints": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapShowBothWaypoints": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapWaypointOrder": "server_first",
+    "confluxMapWaypointCompact": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapWaypointDimension": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapWaypointDistance": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapQuickPublish": false,
+    "confluxMapRememberList": true,
+    "confluxMapCloseAfterTeleport": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "confluxMapUnknownHeight": 128,
+    "confluxMapTemporaryWaypoint": {
+      "keys": ""
+    },
+    "itemManagerRecipeHistory": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemManagerRecipeHistoryRows": 3,
+    "itemManagerRecipeHistoryPosition": "bottom_right",
+    "cycleItemManagerRecipeHistoryPosition": {
+      "keys": ""
+    },
+    "itemManagerRecipeHistoryExpanded": false,
+    "litematicaAutoRefill": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaRefillExpanded": false,
+    "litematicaRefillAllowFake": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaRefillAmount": 32,
+    "litematicaRefillSilent": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "printerAutoRefill": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "printerRefillExpanded": false,
+    "printerRefillAllowFake": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "printerRefillAmount": 32,
+    "printerRefillSilent": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaSaveFilter": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaSaveFilterExpanded": false,
+    "litematicaSaveFilterMode": "blacklist",
+    "litematicaSaveWhitelist": [],
+    "litematicaSaveBlacklist": [],
+    "litematicaDeleteFilter": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaDeleteFilterExpanded": false,
+    "litematicaDeleteFilterMode": "blacklist",
+    "litematicaDeleteWhitelist": [],
+    "litematicaDeleteBlacklist": [],
+    "litematicaPasteFilter": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "litematicaPasteFilterExpanded": false,
+    "litematicaPasteFilterMode": "blacklist",
+    "litematicaPasteWhitelist": [],
+    "litematicaPasteBlacklist": []
+  },
+  "Disabled": {
+    "customBlockRenderDisable": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "blockRenderDisableExpanded": false,
+    "blockRenderListMode": "blacklist",
+    "blockRenderBlacklist": [],
+    "blockRenderWhitelist": [],
+    "blockRenderHideBlockEntities": true,
+    "blockRenderHideOutline": false,
+    "blockRenderHoldShow": false,
+    "blockRenderHoldShowHotkey": {
+      "keys": ""
+    },
+    "renderFilterData": [],
+    "blockRenderGroupAdd": {
+      "keys": ""
+    },
+    "blockRenderGroupRemove": {
+      "keys": ""
+    },
+    "fluidTransparency": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "fluidTransparencyExpanded": true,
+    "fluidTransparencyInside": true,
+    "waterTransparencyEnabled": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "waterTransparency": 50,
+    "lavaTransparencyEnabled": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "lavaTransparency": 50,
+    "disableFluidRendering": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "disableNonSourceFluidRendering": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "customEntityRenderDisable": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "entityRenderDisableExpanded": false,
+    "entityRenderGroupAdd": {
+      "keys": ""
+    },
+    "entityRenderGroupRemove": {
+      "keys": ""
+    },
+    "entityRenderDisableMode": "whitelist",
+    "entityRenderDisableBlacklist": [],
+    "entityRenderDisableWhitelist": [],
+    "entityRenderDisableModeHotkey": {
+      "keys": ""
+    },
+    "entityRenderHoldShow": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "entityRenderHoldShowHotkey": {
+      "keys": ""
+    },
+    "entityRenderAggregation": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "entityAggregationThreshold": 11,
+    "entityAggregationRadius": 1.0,
+    "entityAggregationScanInterval": 10,
+    "entityAggregationCountDisplay": "always",
+    "entityAggregationCountDisplayHotkey": {
+      "keys": ""
+    },
+    "entityAggregationLabelPosition": "top",
+    "entityAggregationListMode": "none",
+    "entityAggregationWhitelist": [],
+    "entityAggregationBlacklist": [],
+    "entityAggregationCountOnly": {
+      "enabled": false,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "entityAggregationSeparateSizes": true,
+    "entityRenderAggregationExpanded": false,
+    "itemRenderAggregation": {
+      "enabled": true,
+      "hotkey": {
+        "keys": ""
+      }
+    },
+    "itemAggregationThreshold": 2,
+    "itemAggregationRadius": 1.0,
+    "itemAggregationScanInterval": 10,
+    "itemAggregationCountDisplay": "always",
+    "itemAggregationCountDisplayHotkey": {
+      "keys": ""
+    },
+    "itemAggregationNameDisplay": "always",
+    "itemAggregationLabelPosition": "top",
+    "itemAggregationListMode": "none",
+    "itemAggregationWhitelist": [],
+    "itemAggregationBlacklist": [],
+    "itemRenderAggregationExpanded": false
+  }
+}

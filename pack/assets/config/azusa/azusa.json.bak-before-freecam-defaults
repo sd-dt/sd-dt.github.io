@@ -1,0 +1,48 @@
+{
+  "general": {
+    "configMenu": {
+      "keys": ""
+    },
+    "f1HideNametags": true,
+    "f1CinematicEnabled": true,
+    "f1CinematicFovEnabled": true,
+    "f1CinematicFov": 30.0
+  },
+  "interaction": {
+    "toolInteractionPriority": "interactable_first",
+    "offhandFoodPriority": "flight_first"
+  },
+  "renderFilter": {
+    "renderFilterMode": "off",
+    "renderFilterEntities": [],
+    "renderFilterParticles": [],
+    "hideInvisibleEntityNames": true
+  },
+  "freecam": {
+    "freecamHideInWallOverlay": true,
+    "freecamInteractions": true,
+    "freecamBlockInteractions": true,
+    "freecamEntityInteractions": true,
+    "freecamAimFacing": true
+  },
+  "wine": {
+    "wineEnabled": false,
+    "wineToggle": {
+      "keys": ""
+    },
+    "wineRadius": 10.0,
+    "wineCompression": 50.0,
+    "wineWidth": 50.0,
+    "wineSpeed": 1.0,
+    "wineBgm": true
+  },
+  "aim": {},
+  "hotkeys": {
+    "configMenu": {
+      "keys": ""
+    },
+    "wineToggle": {
+      "keys": ""
+    }
+  }
+}

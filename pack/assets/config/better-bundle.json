@@ -1,0 +1,15 @@
+{
+  "toggleLeftPadding": 30,
+  "toggleBottomPadding": 8,
+  "toggleSize": 18,
+  "buttonCorner": "BOTTOM_LEFT",
+  "panelSide": "LEFT",
+  "panelOpacity": 150,
+  "glassStyle": true,
+  "themeBase": 16050928,
+  "themeBorder": 16771570,
+  "themeAccent": 15036061,
+  "themeShade": 7230819,
+  "showItemCounts": true,
+  "showEmptyBundles": false
+}

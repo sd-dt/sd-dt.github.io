@@ -1,0 +1,13 @@
+{
+  "disableEmptyHandSwitchToggle": false,
+  "disable": false,
+  "debug": false,
+  "fast": true,
+  "simpleMode": false,
+  "floorsBlacklist": [],
+  "ranges": [],
+  "blockWhitelist": [
+    "minecraft:bedrock"
+  ],
+  "limitMax": 1
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "folders": [],
+  "serverAssignments": [
+    {
+      "entryId": "190c2427-1f1d-44fa-8187-613c0d78d17d",
+      "order": 0,
+      "lastName": "Minecraft服务器",
+      "lastAddress": "mc.zenoxs.cn",
+      "lastIndex": 0,
+      "favorite": false
+    }
+  ],
+  "lastActiveIds": [
+    "190c2427-1f1d-44fa-8187-613c0d78d17d"
+  ]
+}

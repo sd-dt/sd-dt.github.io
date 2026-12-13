@@ -1,0 +1,16 @@
+{
+  "hideWarning": false,
+  "disableAsyncPlayback": false,
+  "omnidirectionalNoteBlockSounds": true,
+  "expectedServerVersion": "All",
+  "tuningSpeed": "Spigot",
+  "playbackPacketRatelimit": "Limit500",
+  "delayPlaybackStartBySecs": 0.0,
+  "instrumentDetectionWorkaround": true,
+  "autoScrollToLastSelected": true,
+  "rememberLastSelectedOnRestart": false,
+  "showProgressBarOverlay": true,
+  "autoSwitchNoteBlocks": false,
+  "favorites": [],
+  "lastSelectedSong": ""
+}
