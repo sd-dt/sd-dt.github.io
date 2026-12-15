@@ -1,14 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.4.0",
-    "mirrors":  [
-                    {
-                        "name":  "mcimirror",
-                        "match":  "cdn.modrinth.com",
-                        "template":  "https://mod.mcimirror.top{path}"
-                    }
-                ],
-    "generated":  "2026-12-14T13:48:54Z",
+    "version":  "0.4.1",
+    "generated":  "2026-12-15T15:21:23Z",
     "remove":  [
                    "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
@@ -33,7 +26,8 @@
                    "mods/maumm-pack-0.2.6.jar",
                    "mods/maumm-pack-0.2.7.jar",
                    "mods/maumm-pack-0.2.8.jar",
-                   "mods/maumm-pack-0.2.9.jar"
+                   "mods/maumm-pack-0.2.9.jar",
+                   "mods/maumm-pack-0.3.0.jar"
                ],
     "files":  [
                   {
@@ -943,10 +937,22 @@
                       "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.1.0-263.jar"
                   },
                   {
-                      "path":  "mods/maumm-pack-0.3.0.jar",
-                       "sha256":  "f0ee5f59b2db633f3b1ed23b306db5344d32790c23f5d9bf09651f24c21a2aad",
-                       "size":  83715,
-                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.3.0.jar"
+                      "path":  "mods/maumm-pack-0.3.1.jar",
+                      "sha256":  "0e8819d80a87d772ea0d6f1ff77faf20025b244e14c712d78fd89b6d8a6240cf",
+                      "size":  84528,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.3.1.jar"
                   }
-              ]
+              ],
+    "mirrors":  [
+                    {
+                        "name":  "sdserver",
+                        "match":  "cdn.modrinth.com",
+                        "template":  "http://43.142.104.206:18443/modrinth{path}"
+                    },
+                    {
+                        "name":  "sdserver-site",
+                        "match":  "sd-dt.github.io",
+                        "template":  "http://43.142.104.206:18443{path}"
+                    }
+                ]
 }
