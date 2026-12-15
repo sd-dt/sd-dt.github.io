@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated": "2026-12-15T15:46:45",
+  "generated": "2026-12-15T15:55:42",
   "base": "https://sd-dt.github.io/pack/assets/",
   "files": [
     {"path":"config/advancements_reloaded.json","sha256":"6308fe1daf720dbdf2a81beb6dc3d92997b17514490978afaa0b71e33bb22d3e","size":516,"url":"https://sd-dt.github.io/pack/assets/config/advancements_reloaded.json"},
@@ -549,7 +549,6 @@
     {"path":"resourcepacks/三月玲珑March7thSuki-汉仪润圆65W-Caxton矢量字体-26.3.zip","sha256":"dfb08a69c2139fcc8981e7df6a4e45e39ea9861b63c7af7aa95d3964c9b33ca0","size":3457805,"url":"https://sd-dt.github.io/pack/assets/resourcepacks/%E4%B8%89%E6%9C%88%E7%8E%B2%E7%8F%91March7thSuki-%E6%B1%89%E4%BB%AA%E6%B6%A6%E5%9C%8665W-Caxton%E7%9F%A2%E9%87%8F%E5%AD%97%E4%BD%93-26.3.zip"},
     {"path":"resourcepacks/护眼大补丸1.19-26.3.zip","sha256":"74d5d2d04d0c9a5547e1fe58abdcc5f1d4a82e347cf1703d513d8a56246cd401","size":293001,"url":"https://sd-dt.github.io/pack/assets/resourcepacks/%E6%8A%A4%E7%9C%BC%E5%A4%A7%E8%A1%A5%E4%B8%B81.19-26.3.zip"},
     {"path":"shaderpacks/ComplementaryReimagined_r5.10.zip","sha256":"4a61c33c87a7febe7ce898c51ca233683cd1d9854dd8fb7b0d039c88dec2fca2","size":567387,"url":"https://sd-dt.github.io/pack/assets/shaderpacks/ComplementaryReimagined_r5.10.zip"},
-    {"path":"configureddefaults/README.md","sha256":"212484b0e1c0e735af1c058ca829d24c93230ebab7b8e0e502794bf5d476183c","size":1118,"url":"https://sd-dt.github.io/pack/assets/configureddefaults/README.md"},
-    {"path":"resourcepacks/[26.3]§5§l【呆鹅·银狼】动态遐蝶融合包-精简.zip","sha256":"18134681c28a0efe0d0f0ce97c9587510e39149ce6c9a986a79dfa3105b79d76","size":423363,"url":"https://sd-dt.github.io/pack/assets/resourcepacks/%5B26.3%5D%C2%A75%C2%A7l%E3%80%90%E5%91%86%E9%B9%85%C2%B7%E9%93%B6%E7%8B%BC%E3%80%91%E5%8A%A8%E6%80%81%E9%81%90%E8%9D%B6%E8%9E%8D%E5%90%88%E5%8C%85-%E7%B2%BE%E7%AE%80.zip"}
+    {"path":"configureddefaults/README.md","sha256":"212484b0e1c0e735af1c058ca829d24c93230ebab7b8e0e502794bf5d476183c","size":1118,"url":"https://sd-dt.github.io/pack/assets/configureddefaults/README.md"}
   ]
 }
