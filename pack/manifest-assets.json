@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated": "2026-12-16T01:50:00",
+  "generated": "2026-12-16T02:20:00",
   "base": "https://sd-dt.github.io/pack/assets/",
   "files": [
     {
@@ -3287,8 +3287,8 @@
     },
     {
       "path": "options.txt",
-      "sha256": "38d24625b041166e9e3d0266a39191d5acf74a2a726f6039a9ee2c9669ae0130",
-      "size": 15027,
+      "sha256": "205455f0aa6eca8f11b1e1be0f73f99969e51380d72cf2badb3f575b444a7e8b",
+      "size": 15245,
       "url": "https://sd-dt.github.io/pack/assets/options.txt"
     }
   ]

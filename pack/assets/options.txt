@@ -65,7 +65,7 @@ damageTiltStrength:1.0
 highContrast:false
 highContrastBlockOutline:false
 narratorHotkey:true
-resourcePacks:["vanilla","file/[眨眼补丁]FA+Player-vJE.zip","file/FA+Player-v1.1.zip","file/护眼大补丸1.19-26.3.zip","file/XK redstone display 26.3.0.zip","file/§cCozyUI§b  §7v1.11 §0.zip","file/!江原绘景 无缝玻璃 通透 扩展包 2602A.zip","chesttracker:darkmode_texture","punchy:punchy"]
+resourcePacks:["vanilla","file/护眼大补丸1.19-26.3.zip","file/[眨眼补丁]FA+Player-vJE.zip","file/XK redstone display 26.3.0.zip","file/!江原绘景 无缝玻璃 通透 扩展包 2602A.zip","chesttracker:darkmode_texture","file/§cCozyUI§b  §7v1.11 §0.zip","punchy:punchy","file/Azusa 汉化补充 v1.2.zip","file/Punchy汉化包.zip","file/FA+Player-v1.1.zip","file/FA+Player-vJE.zip","file/Polaris1.5.zip","file/三月玲珑March7thSuki-汉仪润圆65W-Caxton矢量字体-26.3.zip","flat_shulker_icons","black_icons"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:zh_cn
