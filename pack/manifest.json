@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.4.4",
-    "generated":  "2026-12-15T16:54:29Z",
+    "version":  "0.4.5",
+    "generated":  "2026-12-17T11:41:37Z",
     "remove":  [
                    "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
@@ -30,7 +30,8 @@
                    "mods/maumm-pack-0.3.0.jar",
                    "mods/maumm-pack-0.3.1.jar",
                    "mods/maumm-pack-0.4.0.jar",
-                   "mods/maumm-pack-0.4.1.jar"
+                   "mods/maumm-pack-0.4.1.jar",
+                   "mods/yuisync-0.1.2-26.3.jar"
                ],
     "files":  [
                   {
@@ -892,10 +893,10 @@
                       "url":  "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar"
                   },
                   {
-                      "path":  "mods/yuisync-0.1.2-26.3.jar",
-                      "sha256":  "95fbc5f6238795d074565def541778a0f51344d69b08ae0cee47bd0a60ebc1ac",
-                      "size":  1014906,
-                      "url":  "https://sd-dt.github.io/pack/mods/yuisync-0.1.2-26.3.jar"
+                      "path":  "mods/yuisync-0.1.6-26.3.jar",
+                      "sha256":  "b13f708967cc46113c15741004bc648166bb18a7115861e990554647cb182ea1",
+                      "size":  1059134,
+                      "url":  "https://sd-dt.github.io/pack/mods/yuisync-0.1.6-26.3.jar"
                   },
                   {
                       "path":  "mods/zconfig-1.0.0+26.x.jar",
