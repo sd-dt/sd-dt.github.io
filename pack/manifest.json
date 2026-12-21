@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.4.6",
-    "generated":  "2026-12-21T17:59:25Z",
+    "version":  "0.4.7",
+    "generated":  "2026-12-21T19:25:02Z",
     "remove":  [
                    "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
@@ -14,6 +14,7 @@
                    "mods/instance-mover-fabric-v26-1.1.9.jar",
                    "mods/maumm-0.1.0.jar",
                    "mods/instance-mover-fabric-v26-1.2.2.jar",
+            "mods/instance-mover-fabric-v26-1.1.4.jar",
                    "mods/MuoniumPlayer-26.3-fabric-2.7.4.jar",
                    "mods/maumm-0.1.1.jar",
                    "mods/maumm-0.1.2.jar",
@@ -923,10 +924,10 @@
                       "url":  "https://sd-dt.github.io/pack/mods/flashbackfix-1.0.0-263.jar"
                   },
                   {
-                      "path":  "mods/instance-mover-fabric-v26-1.1.4.jar",
-                      "sha256":  "d282d71d54cbaf9b3f6825deae263f4b2df571a23e0fd77615bee0929a4e8724",
-                      "size":  440389,
-                      "url":  "https://sd-dt.github.io/pack/mods/instance-mover-fabric-v26-1.1.4.jar"
+                      "path":  "mods/instance-mover-fabric-v26-1.2.3.jar",
+                      "sha256":  "eebce833b4cc3657edb3a6e0d45d4dbf087eda36450194c2e829197661d53307",
+                      "size":  429847,
+                      "url":  "https://sd-dt.github.io/pack/mods/instance-mover-fabric-v26-1.2.3.jar"
                   },
                   {
                       "path":  "mods/guiscaleoddfix-1.0.0-263.jar",
