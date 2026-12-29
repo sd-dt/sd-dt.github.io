@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.4.7",
-    "generated":  "2026-12-21T19:25:02Z",
+    "version":  "0.4.8",
+    "generated":  "2026-12-29T13:24:16Z",
     "remove":  [
                    "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
@@ -32,7 +32,9 @@
                    "mods/maumm-pack-0.3.1.jar",
                    "mods/maumm-pack-0.4.0.jar",
                    "mods/maumm-pack-0.4.1.jar",
-                   "mods/yuisync-0.1.2-26.3.jar"
+                   "mods/yuisync-0.1.2-26.3.jar",
+                   "mods/[物品物理掉落] ItemPhysic_FABRIC_v1.8.18_mc26.3.jar",
+                   "mods/maumm-pack-0.4.2.jar"
                ],
     "files":  [
                   {
@@ -324,11 +326,11 @@
                       "url":  "https://cdn.modrinth.com/data/JygyCSA4/versions/MvoqaGhE/itemscroller-fabric-26.3-0.33.1.jar"
                   },
                   {
-                      "path":  "mods/[物品物理掉落] ItemPhysic_FABRIC_v1.8.18_mc26.3.jar",
-                      "sha256":  "f1fc3eb77955b87d99327cf3a970958e04a28dda50b9adf2766443f21d92e866",
-                      "size":  61970,
-                      "url":  "https://cdn.modrinth.com/data/aT8BzaOj/versions/dPCINVjI/ItemPhysic_FABRIC_v1.8.18_mc26.3.jar"
-                  },
+                      "path":  "mods/[物品物理掉落] ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar",
+                      "sha256":  "7efaf610700cbc79812f771a5c7f3d7109b582e1e7e24e856f1ad19a23d9bd6c",
+                      "size":  28095,
+                      "url":  "https://sd-dt.github.io/pack/mods/%5B%E7%89%A9%E5%93%81%E7%89%A9%E7%90%86%E6%8E%89%E8%90%BD%5D%20ItemPhysicLite_FABRIC_v1.6.13_mc26.3.jar"
+},
                   {
                       "path":  "mods/[箱子追踪非官方移植版] chesttracker-2.8.4+26.3.jar",
                       "sha256":  "78f8407e70721d9acf26be02ca20a078200fcbe61ba3f19a209e959e01e07b09",
@@ -942,11 +944,11 @@
                       "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.1.0-263.jar"
                   },
                   {
-                      "path":  "mods/maumm-pack-0.4.2.jar",
-                      "sha256":  "ed36c5f45ac98d3305cf4d8404c94dac03f1dd0d38f5e016914ff96fa8f57311",
-                      "size":  85414,
-                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.4.2.jar"
-                  }
+                      "path":  "mods/maumm-pack-0.4.3.jar",
+                      "sha256":  "85b10ad1e3a5ce46ff055ee1c7826ba435fc3c0723466c0beb4893ec1fc334f3",
+                      "size":  86137,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.4.3.jar"
+}
               ],
     "mirrors":  [
                     {
