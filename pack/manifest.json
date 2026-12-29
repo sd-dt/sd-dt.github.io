@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.4.8",
-    "generated":  "2026-12-29T13:24:16Z",
+    "version":  "0.4.9",
+    "generated":  "2026-12-29T13:31:19Z",
     "remove":  [
                    "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
@@ -34,7 +34,8 @@
                    "mods/maumm-pack-0.4.1.jar",
                    "mods/yuisync-0.1.2-26.3.jar",
                    "mods/[物品物理掉落] ItemPhysic_FABRIC_v1.8.18_mc26.3.jar",
-                   "mods/maumm-pack-0.4.2.jar"
+                   "mods/maumm-pack-0.4.2.jar",
+                   "mods/maumm-pack-0.4.3.jar"
                ],
     "files":  [
                   {
@@ -944,10 +945,10 @@
                       "url":  "https://sd-dt.github.io/pack/mods/stickwood-1.1.0-263.jar"
                   },
                   {
-                      "path":  "mods/maumm-pack-0.4.3.jar",
-                      "sha256":  "85b10ad1e3a5ce46ff055ee1c7826ba435fc3c0723466c0beb4893ec1fc334f3",
-                      "size":  86137,
-                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.4.3.jar"
+                      "path":  "mods/maumm-pack-0.4.4.jar",
+                      "sha256":  "6a8e0d9a9ed4cb2246064c8eee4467407ef73cd8209766769a0fe7ee2c8ab620",
+                      "size":  86166,
+                      "url":  "https://sd-dt.github.io/pack/mods/maumm-pack-0.4.4.jar"
 }
               ],
     "mirrors":  [
