@@ -1,7 +1,7 @@
 {
     "name":  "Azusa_march3_dt-26.3",
-    "version":  "0.4.9",
-    "generated":  "2026-12-29T13:31:19Z",
+    "version":  "0.5.0",
+    "generated":  "2026-12-29T14:13:37Z",
     "remove":  [
                    "mods/maumm-pack-0.2.4.jar",
                    "mods/maumm-pack-0.2.3.jar",
@@ -664,8 +664,8 @@
                   },
                   {
                       "path":  "mods/litematica-printer-EMT.jar",
-                      "sha256":  "75762913278a37949f3eeb019a58a8b920cfbb15e0903bb517e9dee455c25b60",
-                      "size":  11781918,
+                      "sha256":  "c7882807fa19d14bbdbde32453c986bb2b4bbbf8db27e52ab597125bbada50ea",
+                      "size":  11912093,
                       "url":  "https://sd-dt.github.io/pack/mods/litematica-printer-EMT.jar"
                   },
                   {
